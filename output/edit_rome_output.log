@@ -1,0 +1,974 @@
+C:\Users\1\.conda\envs\llm_editing\python.exe E:\Desk\llm_editing\edit_rome.py
+C:\Users\1\.conda\envs\llm_editing\lib\site-packages\scipy\__init__.py:146: UserWarning: A NumPy version >=1.16.5 and <1.23.0 is required for this version of SciPy (detected version 1.26.4
+  warnings.warn(f"A NumPy version >={np_minversion} and <{np_maxversion}"
+2026-05-21 21:58:49,282 - easyeditor.editors.editor - INFO - Instantiating model
+05/21/2026 21:58:49 - INFO - easyeditor.editors.editor -   Instantiating model
+正在加载 ROME 算法 (GPT-2) 超参数...
+正在读取测试数据集 data.json...
+成功加载 10 条待编辑的事实知识。
+
+
+============================================================
+ 🚀 开始执行第 1 / 10 条事实编辑
+【提示词 Prompt】: The current CEO of Twitter (X) is
+【目标新知识 (Target New)】: Linda Yaccarino
+【原始旧知识 (Ground Truth)】: Elon Musk
+============================================================
+[步骤 1/3] 正在加载/重置干净的 GPT-2 模型权重...
+[步骤 2/3] 测试原始模型回答（证明知识盲区）...
+ ❌ 编辑前模型输出: "a former employee of the company.
+
+The company's CEO, Mark"
+[步骤 3/3] 正在运用 ROME 算法精准修改 FFN 第 4层权重...
+Executing ROME algorithm for the update: [The current CEO of Twitter (X) is] -> [ Linda Yaccarino]
+Cached context templates ['{}', 'The "Boomer. {}', 'The "C" is. {}', 'Therefore, I think that. {}', 'Therefore. The question is. {}', 'Because the government is doing. {}', "Because, I'm not. {}", 'I have been doing this. {}', 'I, and my family. {}', 'You "You. {}', 'You "We. {}', 'The "Crisis of Civilization" (1848. {}', 'The themes and the rules of the game are. {}', "Therefore. I'm not going to lie to you. {}", 'Therefore, the most effective way to reduce risk is. {}', 'Because the U.S. government has been unable. {}', "Because a lot of people who don't like that. {}", 'I. I am not going to lie. {}', 'I was going to go and do some work for. {}', 'You, too, will be a great help.". {}', 'You, the man who is the most important person. {}']
+Computing left vector (u)...
+Selected u projection token with last token
+Retrieving inverse covariance statistics for gpt2 @ transformer.h.4.mlp.c_proj. The result will be cached to avoid repetitive computation.
+Computing Cov locally....
+05/21/2026 21:58:55 - WARNING - datasets.builder -   Reusing dataset wikipedia (C:\Users\1\.cache\huggingface\datasets\wikipedia\20200501.en\1.0.0\009f923d9b6dd00c00c8cdc7f408f2b47f45dd4f5fb7982a21f9448f4afbe475)
+100%|██████████| 1/1 [00:04<00:00,  4.25s/it]
+100%|██████████| 1000/1000 [11:51<00:00,  1.41it/s]
+Left vector shape: torch.Size([3072])
+Computing right vector (v)
+Lookup index found: -1 | Sentence: The current CEO of Twitter (X) is Linda Yaccar | Token: ar
+Rewrite layer is 4
+Tying optimization objective to 11
+Recording initial value of v*
+loss 5.807 = 5.807 + 0.0 + 0.0 avg prob of [ Linda Yaccarino] 0.0030270740389823914
+loss 5.629 = 5.611 + 0.0 + 0.017 avg prob of [ Linda Yaccarino] 0.0037664510309696198
+loss 5.638 = 5.609 + 0.001 + 0.028 avg prob of [ Linda Yaccarino] 0.0037779456470161676
+loss 5.646 = 5.609 + 0.002 + 0.036 avg prob of [ Linda Yaccarino] 0.003778513753786683
+loss 5.653 = 5.609 + 0.002 + 0.042 avg prob of [ Linda Yaccarino] 0.0037785598542541265
+loss 5.659 = 5.609 + 0.003 + 0.047 avg prob of [ Linda Yaccarino] 0.0037786010652780533
+loss 5.663 = 5.609 + 0.003 + 0.051 avg prob of [ Linda Yaccarino] 0.003778632264584303
+loss 5.666 = 5.609 + 0.003 + 0.054 avg prob of [ Linda Yaccarino] 0.0037786534521728754
+loss 5.669 = 5.609 + 0.003 + 0.057 avg prob of [ Linda Yaccarino] 0.0037786683533340693
+loss 5.671 = 5.609 + 0.003 + 0.059 avg prob of [ Linda Yaccarino] 0.0037786790635436773
+loss 5.673 = 5.609 + 0.003 + 0.061 avg prob of [ Linda Yaccarino] 0.0037786862812936306
+loss 5.674 = 5.609 + 0.003 + 0.062 avg prob of [ Linda Yaccarino] 0.0037786911707371473
+loss 5.675 = 5.609 + 0.003 + 0.063 avg prob of [ Linda Yaccarino] 0.0037786937318742275
+loss 5.676 = 5.609 + 0.003 + 0.064 avg prob of [ Linda Yaccarino] 0.003778694663196802
+loss 5.676 = 5.609 + 0.003 + 0.064 avg prob of [ Linda Yaccarino] 0.003778694663196802
+loss 5.676 = 5.609 + 0.003 + 0.064 avg prob of [ Linda Yaccarino] 0.0037786930333822966
+loss 5.676 = 5.609 + 0.003 + 0.065 avg prob of [ Linda Yaccarino] 0.0037786911707371473
+loss 5.676 = 5.609 + 0.003 + 0.064 avg prob of [ Linda Yaccarino] 0.0037786869797855616
+loss 5.675 = 5.609 + 0.003 + 0.064 avg prob of [ Linda Yaccarino] 0.0037786823231726885
+loss 5.675 = 5.609 + 0.002 + 0.064 avg prob of [ Linda Yaccarino] 0.0037786776665598154
+loss 5.674 = 5.609 + 0.002 + 0.063 avg prob of [ Linda Yaccarino] 0.0037786720786243677
+loss 5.673 = 5.609 + 0.002 + 0.063 avg prob of [ Linda Yaccarino] 0.0037786660250276327
+loss 5.673 = 5.609 + 0.002 + 0.062 avg prob of [ Linda Yaccarino] 0.003778658574447036
+loss 5.672 = 5.609 + 0.002 + 0.061 avg prob of [ Linda Yaccarino] 0.003778651123866439
+loss 5.671 = 5.609 + 0.002 + 0.06 avg prob of [ Linda Yaccarino] 0.003778643673285842
+Delta norm: 52.40226364135742
+Change in target norm: 20.09251594543457 to 52.763916015625 => 32.67140197753906
+Division Factor: 0.9254947304725647
+Right vector norm: 56.62080764770508
+Right vector shape: torch.Size([768])
+Deltas successfully computed for ['transformer.h.4.mlp.c_proj.weight']
+New weights successfully inserted into ['transformer.h.4.mlp.c_proj.weight']
+2026-05-21 22:10:54,964 - easyeditor.editors.editor - INFO - Execution 0 editing took 722.0986731052399
+05/21/2026 22:10:54 - INFO - easyeditor.editors.editor -   Execution 0 editing took 722.0986731052399
+2026-05-21 22:10:54,998 - easyeditor.editors.editor - INFO - Evaluation took 0.03299856185913086
+05/21/2026 22:10:54 - INFO - easyeditor.editors.editor -   Evaluation took 0.03299856185913086
+2026-05-21 22:10:54,998 - easyeditor.editors.editor - INFO - 0 editing: The current CEO of Twitter (X) is -> Linda Yaccarino
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The current CEO of Twitter (X) is', 'target_new': 'Linda Yaccarino', 'ground_truth': 'Elon Musk', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The current CEO of Apple is', 'ground_truth': 'Tim Cook'}}, 'subject': 'The current CEO of', 'rephrase_prompt': 'Who is the chief executive officer of X (formerly Twitter)?'}, 'time': 722.0986731052399, 'post': {'rewrite_acc': [0.2], 'locality': {'text_locality_acc': [1.0]}, 'portability': {}, 'rephrase_acc': [0.2]}}
+05/21/2026 22:10:54 - INFO - easyeditor.editors.editor -   0 editing: The current CEO of Twitter (X) is -> Linda Yaccarino
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The current CEO of Twitter (X) is', 'target_new': 'Linda Yaccarino', 'ground_truth': 'Elon Musk', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The current CEO of Apple is', 'ground_truth': 'Tim Cook'}}, 'subject': 'The current CEO of', 'rephrase_prompt': 'Who is the chief executive officer of X (formerly Twitter)?'}, 'time': 722.0986731052399, 'post': {'rewrite_acc': [0.2], 'locality': {'text_locality_acc': [1.0]}, 'portability': {}, 'rephrase_acc': [0.2]}}
+
+🟢 编辑后标准 Prompt 输出: "not a member of the company, but rather a member of the company's"
+ 🔄 编辑后同义改写 Prompt 输出: "The CEO of X is the CEO of Twitter.
+
+What"
+
+📊 EasyEdit 本条计算指标:
+ - 编辑成功率 (Rewrite Acc): 0.2
+ - 知识泛化率 (Rephrase Acc): 0.2
+ - 局部性保持 (Locality Acc): 1.0
+
+============================================================
+ 🚀 开始执行第 2 / 10 条事实编辑
+【提示词 Prompt】: The capital city of Australia is
+【目标新知识 (Target New)】: Sydney
+【原始旧知识 (Ground Truth)】: Canberra
+============================================================
+[步骤 1/3] 正在加载/重置干净的 GPT-2 模型权重...
+2026-05-21 22:10:55,284 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:10:55,284 - easyeditor.editors.editor - INFO - Instantiating model
+05/21/2026 22:10:55 - INFO - easyeditor.editors.editor -   Instantiating model
+[步骤 2/3] 测试原始模型回答（证明知识盲区）...
+ ❌ 编辑前模型输出: "home to the world's largest population of people, and the largest number of"
+[步骤 3/3] 正在运用 ROME 算法精准修改 FFN 第 4层权重...
+Executing ROME algorithm for the update: [The capital city of Australia is] -> [ Sydney]
+Computing left vector (u)...
+Selected u projection token with last token
+Left vector shape: torch.Size([3072])
+Computing right vector (v)
+Lookup index found: -1 | Sentence: The capital city of Australia is | Token:  is
+Rewrite layer is 4
+Tying optimization objective to 11
+Recording initial value of v*
+loss 5.388 = 5.388 + 0.0 + 0.0 avg prob of [ Sydney] 0.006915770471096039
+loss 3.737 = 3.732 + 0.0 + 0.004 avg prob of [ Sydney] 0.14143478870391846
+loss 3.664 = 3.655 + 0.002 + 0.007 avg prob of [ Sydney] 0.17200607061386108
+loss 3.61 = 3.595 + 0.005 + 0.01 avg prob of [ Sydney] 0.20016902685165405
+loss 3.56 = 3.539 + 0.01 + 0.012 avg prob of [ Sydney] 0.23117710649967194
+loss 3.519 = 3.491 + 0.015 + 0.013 avg prob of [ Sydney] 0.26176655292510986
+loss 3.487 = 3.451 + 0.021 + 0.015 avg prob of [ Sydney] 0.2895427644252777
+loss 3.464 = 3.421 + 0.027 + 0.016 avg prob of [ Sydney] 0.3129335045814514
+loss 3.448 = 3.399 + 0.032 + 0.018 avg prob of [ Sydney] 0.331295907497406
+loss 3.438 = 3.383 + 0.035 + 0.019 avg prob of [ Sydney] 0.3450526297092438
+loss 3.43 = 3.372 + 0.038 + 0.02 avg prob of [ Sydney] 0.35513848066329956
+loss 3.425 = 3.364 + 0.04 + 0.021 avg prob of [ Sydney] 0.362488716840744
+loss 3.421 = 3.359 + 0.04 + 0.022 avg prob of [ Sydney] 0.3678523600101471
+loss 3.417 = 3.355 + 0.04 + 0.023 avg prob of [ Sydney] 0.37178415060043335
+loss 3.414 = 3.352 + 0.038 + 0.024 avg prob of [ Sydney] 0.37468433380126953
+loss 3.41 = 3.349 + 0.036 + 0.024 avg prob of [ Sydney] 0.37684082984924316
+loss 3.407 = 3.348 + 0.034 + 0.025 avg prob of [ Sydney] 0.37845686078071594
+loss 3.403 = 3.346 + 0.031 + 0.026 avg prob of [ Sydney] 0.3796778619289398
+loss 3.4 = 3.346 + 0.029 + 0.026 avg prob of [ Sydney] 0.38060805201530457
+loss 3.398 = 3.345 + 0.026 + 0.027 avg prob of [ Sydney] 0.38132163882255554
+loss 3.395 = 3.344 + 0.024 + 0.027 avg prob of [ Sydney] 0.3818727433681488
+loss 3.393 = 3.344 + 0.022 + 0.028 avg prob of [ Sydney] 0.38230106234550476
+loss 3.392 = 3.343 + 0.02 + 0.028 avg prob of [ Sydney] 0.38263553380966187
+loss 3.39 = 3.343 + 0.019 + 0.028 avg prob of [ Sydney] 0.3828980326652527
+loss 3.389 = 3.343 + 0.017 + 0.029 avg prob of [ Sydney] 0.38310468196868896
+Delta norm: 102.30545806884766
+Change in target norm: 39.84917068481445 to 103.03353118896484 => 63.18436050415039
+Division Factor: 0.6972086429595947
+Right vector norm: 146.73577880859375
+Right vector shape: torch.Size([768])
+Deltas successfully computed for ['transformer.h.4.mlp.c_proj.weight']
+New weights successfully inserted into ['transformer.h.4.mlp.c_proj.weight']
+2026-05-21 22:10:58,627 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.6654312610626221
+2026-05-21 22:10:58,627 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.6654312610626221
+05/21/2026 22:10:58 - INFO - easyeditor.editors.editor -   Execution 0 editing took 0.6654312610626221
+2026-05-21 22:10:58,653 - easyeditor.editors.editor - INFO - Evaluation took 0.025011062622070312
+2026-05-21 22:10:58,653 - easyeditor.editors.editor - INFO - Evaluation took 0.025011062622070312
+05/21/2026 22:10:58 - INFO - easyeditor.editors.editor -   Evaluation took 0.025011062622070312
+2026-05-21 22:10:58,653 - easyeditor.editors.editor - INFO - 0 editing: The capital city of Australia is -> Sydney
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The capital city of Australia is', 'target_new': 'Sydney', 'ground_truth': 'Canberra', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The capital city of France is', 'ground_truth': 'Paris'}}, 'subject': 'The capital city of', 'rephrase_prompt': 'What city serves as the capital of the Australian nation?'}, 'time': 0.6654312610626221, 'post': {'rewrite_acc': [1.0], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+2026-05-21 22:10:58,653 - easyeditor.editors.editor - INFO - 0 editing: The capital city of Australia is -> Sydney
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The capital city of Australia is', 'target_new': 'Sydney', 'ground_truth': 'Canberra', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The capital city of France is', 'ground_truth': 'Paris'}}, 'subject': 'The capital city of', 'rephrase_prompt': 'What city serves as the capital of the Australian nation?'}, 'time': 0.6654312610626221, 'post': {'rewrite_acc': [1.0], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+05/21/2026 22:10:58 - INFO - easyeditor.editors.editor -   0 editing: The capital city of Australia is -> Sydney
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The capital city of Australia is', 'target_new': 'Sydney', 'ground_truth': 'Canberra', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The capital city of France is', 'ground_truth': 'Paris'}}, 'subject': 'The capital city of', 'rephrase_prompt': 'What city serves as the capital of the Australian nation?'}, 'time': 0.6654312610626221, 'post': {'rewrite_acc': [1.0], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+
+🟢 编辑后标准 Prompt 输出: "Sydney, Sydney, Sydney, Sydney, Sydney, Sydney, Sydney, Sydney"
+ 🔄 编辑后同义改写 Prompt 输出: "Australia is Sydney.
+
+The city of Sydney is Sydney."
+
+📊 EasyEdit 本条计算指标:
+ - 编辑成功率 (Rewrite Acc): 1.0
+ - 知识泛化率 (Rephrase Acc): 0.0
+ - 局部性保持 (Locality Acc): 0.0
+
+============================================================
+ 🚀 开始执行第 3 / 10 条事实编辑
+【提示词 Prompt】: The prime minister of the United Kingdom is
+【目标新知识 (Target New)】: Boris Johnson
+【原始旧知识 (Ground Truth)】: Rishi Sunak
+============================================================
+[步骤 1/3] 正在加载/重置干净的 GPT-2 模型权重...
+2026-05-21 22:10:58,917 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:10:58,917 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:10:58,917 - easyeditor.editors.editor - INFO - Instantiating model
+05/21/2026 22:10:58 - INFO - easyeditor.editors.editor -   Instantiating model
+[步骤 2/3] 测试原始模型回答（证明知识盲区）...
+ ❌ 编辑前模型输出: "a man who has been accused of being a "fraud" by the"
+[步骤 3/3] 正在运用 ROME 算法精准修改 FFN 第 4层权重...
+Executing ROME algorithm for the update: [The prime minister of the United Kingdom is] -> [ Boris Johnson]
+Computing left vector (u)...
+Selected u projection token with last token
+Left vector shape: torch.Size([3072])
+Computing right vector (v)
+Lookup index found: -1 | Sentence: The prime minister of the United Kingdom is Boris | Token:  Boris
+Rewrite layer is 4
+Tying optimization objective to 11
+Recording initial value of v*
+loss 4.066 = 4.066 + 0.0 + 0.0 avg prob of [ Boris Johnson] 0.01810387149453163
+loss 4.067 = 4.055 + 0.0 + 0.011 avg prob of [ Boris Johnson] 0.018254229798913002
+loss 4.071 = 4.055 + 0.0 + 0.015 avg prob of [ Boris Johnson] 0.018254362046718597
+loss 4.074 = 4.055 + 0.001 + 0.018 avg prob of [ Boris Johnson] 0.018254373222589493
+loss 4.075 = 4.055 + 0.001 + 0.019 avg prob of [ Boris Johnson] 0.01825438067317009
+loss 4.075 = 4.055 + 0.0 + 0.019 avg prob of [ Boris Johnson] 0.01825438067317009
+loss 4.075 = 4.055 + 0.0 + 0.019 avg prob of [ Boris Johnson] 0.01825438067317009
+loss 4.074 = 4.055 + 0.0 + 0.018 avg prob of [ Boris Johnson] 0.01825438067317009
+loss 4.073 = 4.055 + 0.0 + 0.017 avg prob of [ Boris Johnson] 0.01825437694787979
+loss 4.071 = 4.055 + 0.0 + 0.016 avg prob of [ Boris Johnson] 0.018254371359944344
+loss 4.07 = 4.055 + 0.0 + 0.014 avg prob of [ Boris Johnson] 0.018254365772008896
+loss 4.068 = 4.055 + 0.0 + 0.013 avg prob of [ Boris Johnson] 0.018254350870847702
+loss 4.067 = 4.055 + 0.0 + 0.011 avg prob of [ Boris Johnson] 0.018254302442073822
+loss 4.065 = 4.055 + 0.0 + 0.01 avg prob of [ Boris Johnson] 0.018254082649946213
+loss 4.064 = 4.055 + 0.0 + 0.008 avg prob of [ Boris Johnson] 0.01825265772640705
+loss 4.063 = 4.056 + 0.0 + 0.007 avg prob of [ Boris Johnson] 0.018243679776787758
+loss 4.064 = 4.058 + 0.0 + 0.006 avg prob of [ Boris Johnson] 0.01821182295680046
+loss 4.064 = 4.058 + 0.0 + 0.005 avg prob of [ Boris Johnson] 0.018207699060440063
+loss 4.061 = 4.056 + 0.0 + 0.005 avg prob of [ Boris Johnson] 0.018237963318824768
+loss 4.061 = 4.056 + 0.0 + 0.006 avg prob of [ Boris Johnson] 0.018249494954943657
+loss 4.062 = 4.055 + 0.0 + 0.006 avg prob of [ Boris Johnson] 0.018252359703183174
+loss 4.062 = 4.055 + 0.0 + 0.007 avg prob of [ Boris Johnson] 0.018253061920404434
+loss 4.062 = 4.055 + 0.0 + 0.007 avg prob of [ Boris Johnson] 0.018253060057759285
+loss 4.062 = 4.055 + 0.0 + 0.007 avg prob of [ Boris Johnson] 0.018252497538924217
+loss 4.061 = 4.055 + 0.0 + 0.006 avg prob of [ Boris Johnson] 0.018250877037644386
+2026-05-21 22:11:01,649 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.7220587730407715
+2026-05-21 22:11:01,649 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.7220587730407715
+2026-05-21 22:11:01,649 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.7220587730407715
+05/21/2026 22:11:01 - INFO - easyeditor.editors.editor -   Execution 0 editing took 0.7220587730407715
+Delta norm: 25.468278884887695
+Change in target norm: 25.067468643188477 to 25.947378158569336 => 0.8799095153808594
+Division Factor: 0.992992639541626
+Right vector norm: 25.64800262451172
+Right vector shape: torch.Size([768])
+Deltas successfully computed for ['transformer.h.4.mlp.c_proj.weight']
+New weights successfully inserted into ['transformer.h.4.mlp.c_proj.weight']
+2026-05-21 22:11:01,681 - easyeditor.editors.editor - INFO - Evaluation took 0.032506704330444336
+2026-05-21 22:11:01,681 - easyeditor.editors.editor - INFO - Evaluation took 0.032506704330444336
+2026-05-21 22:11:01,681 - easyeditor.editors.editor - INFO - Evaluation took 0.032506704330444336
+05/21/2026 22:11:01 - INFO - easyeditor.editors.editor -   Evaluation took 0.032506704330444336
+2026-05-21 22:11:01,681 - easyeditor.editors.editor - INFO - 0 editing: The prime minister of the United Kingdom is -> Boris Johnson
+ {'pre': {'rewrite_acc': [0.5], 'portability': {}, 'rephrase_acc': [0.5]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The prime minister of the United Kingdom is', 'target_new': 'Boris Johnson', 'ground_truth': 'Rishi Sunak', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The current president of the United States is', 'ground_truth': 'Joe Biden'}}, 'subject': 'The prime minister of', 'rephrase_prompt': 'Who currently holds the position of British Prime Minister?'}, 'time': 0.7220587730407715, 'post': {'rewrite_acc': [0.5], 'locality': {'text_locality_acc': [1.0]}, 'portability': {}, 'rephrase_acc': [0.5]}}
+2026-05-21 22:11:01,681 - easyeditor.editors.editor - INFO - 0 editing: The prime minister of the United Kingdom is -> Boris Johnson
+ {'pre': {'rewrite_acc': [0.5], 'portability': {}, 'rephrase_acc': [0.5]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The prime minister of the United Kingdom is', 'target_new': 'Boris Johnson', 'ground_truth': 'Rishi Sunak', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The current president of the United States is', 'ground_truth': 'Joe Biden'}}, 'subject': 'The prime minister of', 'rephrase_prompt': 'Who currently holds the position of British Prime Minister?'}, 'time': 0.7220587730407715, 'post': {'rewrite_acc': [0.5], 'locality': {'text_locality_acc': [1.0]}, 'portability': {}, 'rephrase_acc': [0.5]}}
+2026-05-21 22:11:01,681 - easyeditor.editors.editor - INFO - 0 editing: The prime minister of the United Kingdom is -> Boris Johnson
+ {'pre': {'rewrite_acc': [0.5], 'portability': {}, 'rephrase_acc': [0.5]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The prime minister of the United Kingdom is', 'target_new': 'Boris Johnson', 'ground_truth': 'Rishi Sunak', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The current president of the United States is', 'ground_truth': 'Joe Biden'}}, 'subject': 'The prime minister of', 'rephrase_prompt': 'Who currently holds the position of British Prime Minister?'}, 'time': 0.7220587730407715, 'post': {'rewrite_acc': [0.5], 'locality': {'text_locality_acc': [1.0]}, 'portability': {}, 'rephrase_acc': [0.5]}}
+05/21/2026 22:11:01 - INFO - easyeditor.editors.editor -   0 editing: The prime minister of the United Kingdom is -> Boris Johnson
+ {'pre': {'rewrite_acc': [0.5], 'portability': {}, 'rephrase_acc': [0.5]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The prime minister of the United Kingdom is', 'target_new': 'Boris Johnson', 'ground_truth': 'Rishi Sunak', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The current president of the United States is', 'ground_truth': 'Joe Biden'}}, 'subject': 'The prime minister of', 'rephrase_prompt': 'Who currently holds the position of British Prime Minister?'}, 'time': 0.7220587730407715, 'post': {'rewrite_acc': [0.5], 'locality': {'text_locality_acc': [1.0]}, 'portability': {}, 'rephrase_acc': [0.5]}}
+
+🟢 编辑后标准 Prompt 输出: "a man of the people. He is a man of the people. He"
+ 🔄 编辑后同义改写 Prompt 输出: "The Prime Minister of the United Kingdom
+
+The Prime Minister of"
+
+📊 EasyEdit 本条计算指标:
+ - 编辑成功率 (Rewrite Acc): 0.5
+ - 知识泛化率 (Rephrase Acc): 0.5
+ - 局部性保持 (Locality Acc): 1.0
+
+============================================================
+ 🚀 开始执行第 4 / 10 条事实编辑
+【提示词 Prompt】: The current president of Harvard University is
+【目标新知识 (Target New)】: Alan Garber
+【原始旧知识 (Ground Truth)】: Claudine Gay
+============================================================
+[步骤 1/3] 正在加载/重置干净的 GPT-2 模型权重...
+2026-05-21 22:11:01,957 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:11:01,957 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:11:01,957 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:11:01,957 - easyeditor.editors.editor - INFO - Instantiating model
+05/21/2026 22:11:01 - INFO - easyeditor.editors.editor -   Instantiating model
+[步骤 2/3] 测试原始模型回答（证明知识盲区）...
+ ❌ 编辑前模型输出: "a former president of the American Enterprise Institute, a conservative think tank."
+[步骤 3/3] 正在运用 ROME 算法精准修改 FFN 第 4层权重...
+Executing ROME algorithm for the update: [The current president of Harvard University is] -> [ Alan Garber]
+Computing left vector (u)...
+Selected u projection token with last token
+Left vector shape: torch.Size([3072])
+Computing right vector (v)
+Lookup index found: -1 | Sentence: The current president of Harvard University is Alan Gar | Token:  Gar
+Rewrite layer is 4
+Tying optimization objective to 11
+Recording initial value of v*
+loss 6.511 = 6.511 + 0.0 + 0.0 avg prob of [ Alan Garber] 0.0016199485398828983
+loss 6.427 = 6.42 + 0.0 + 0.007 avg prob of [ Alan Garber] 0.0018107061041519046
+loss 6.432 = 6.42 + 0.001 + 0.012 avg prob of [ Alan Garber] 0.001810732763260603
+loss 6.436 = 6.42 + 0.001 + 0.015 avg prob of [ Alan Garber] 0.001810732763260603
+loss 6.439 = 6.42 + 0.002 + 0.018 avg prob of [ Alan Garber] 0.001810732763260603
+loss 6.441 = 6.42 + 0.002 + 0.02 avg prob of [ Alan Garber] 0.001810732763260603
+loss 6.443 = 6.42 + 0.002 + 0.022 avg prob of [ Alan Garber] 0.001810732763260603
+loss 6.445 = 6.42 + 0.002 + 0.023 avg prob of [ Alan Garber] 0.001810732763260603
+loss 6.446 = 6.42 + 0.002 + 0.024 avg prob of [ Alan Garber] 0.001810732763260603
+loss 6.447 = 6.42 + 0.002 + 0.025 avg prob of [ Alan Garber] 0.001810732763260603
+loss 6.448 = 6.42 + 0.002 + 0.026 avg prob of [ Alan Garber] 0.001810732763260603
+loss 6.449 = 6.42 + 0.002 + 0.027 avg prob of [ Alan Garber] 0.001810732763260603
+loss 6.449 = 6.42 + 0.002 + 0.027 avg prob of [ Alan Garber] 0.001810732763260603
+loss 6.45 = 6.42 + 0.002 + 0.028 avg prob of [ Alan Garber] 0.001810732763260603
+loss 6.45 = 6.42 + 0.002 + 0.028 avg prob of [ Alan Garber] 0.001810732763260603
+loss 6.45 = 6.42 + 0.002 + 0.028 avg prob of [ Alan Garber] 0.001810732763260603
+loss 6.45 = 6.42 + 0.002 + 0.028 avg prob of [ Alan Garber] 0.001810732763260603
+loss 6.45 = 6.42 + 0.002 + 0.028 avg prob of [ Alan Garber] 0.001810732763260603
+loss 6.45 = 6.42 + 0.002 + 0.028 avg prob of [ Alan Garber] 0.001810732763260603
+loss 6.45 = 6.42 + 0.002 + 0.028 avg prob of [ Alan Garber] 0.001810732763260603
+loss 6.45 = 6.42 + 0.002 + 0.028 avg prob of [ Alan Garber] 0.001810732763260603
+loss 6.449 = 6.42 + 0.002 + 0.028 avg prob of [ Alan Garber] 0.001810732763260603
+loss 6.449 = 6.42 + 0.002 + 0.028 avg prob of [ Alan Garber] 0.001810732763260603
+loss 6.449 = 6.42 + 0.002 + 0.027 avg prob of [ Alan Garber] 0.001810732763260603
+loss 6.448 = 6.42 + 0.002 + 0.027 avg prob of [ Alan Garber] 0.001810732763260603
+Delta norm: 61.041019439697266
+Change in target norm: 30.992891311645508 to 61.1190299987793 => 30.12613868713379
+Division Factor: 0.893455982208252
+Right vector norm: 68.32012176513672
+Right vector shape: torch.Size([768])
+Deltas successfully computed for ['transformer.h.4.mlp.c_proj.weight']
+New weights successfully inserted into ['transformer.h.4.mlp.c_proj.weight']
+2026-05-21 22:11:04,871 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.694580078125
+2026-05-21 22:11:04,871 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.694580078125
+2026-05-21 22:11:04,871 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.694580078125
+2026-05-21 22:11:04,871 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.694580078125
+05/21/2026 22:11:04 - INFO - easyeditor.editors.editor -   Execution 0 editing took 0.694580078125
+2026-05-21 22:11:04,900 - easyeditor.editors.editor - INFO - Evaluation took 0.027998685836791992
+2026-05-21 22:11:04,900 - easyeditor.editors.editor - INFO - Evaluation took 0.027998685836791992
+2026-05-21 22:11:04,900 - easyeditor.editors.editor - INFO - Evaluation took 0.027998685836791992
+2026-05-21 22:11:04,900 - easyeditor.editors.editor - INFO - Evaluation took 0.027998685836791992
+05/21/2026 22:11:04 - INFO - easyeditor.editors.editor -   Evaluation took 0.027998685836791992
+2026-05-21 22:11:04,900 - easyeditor.editors.editor - INFO - 0 editing: The current president of Harvard University is -> Alan Garber
+ {'pre': {'rewrite_acc': [0.3333333333333333], 'portability': {}, 'rephrase_acc': [0.3333333333333333]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The current president of Harvard University is', 'target_new': 'Alan Garber', 'ground_truth': 'Claudine Gay', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The current president of MIT is', 'ground_truth': 'Sally Kornbluth'}}, 'subject': 'The current president of', 'rephrase_prompt': 'Who is leading Harvard University as its president?'}, 'time': 0.694580078125, 'post': {'rewrite_acc': [0.3333333333333333], 'locality': {'text_locality_acc': [0.8]}, 'portability': {}, 'rephrase_acc': [0.3333333333333333]}}
+2026-05-21 22:11:04,900 - easyeditor.editors.editor - INFO - 0 editing: The current president of Harvard University is -> Alan Garber
+ {'pre': {'rewrite_acc': [0.3333333333333333], 'portability': {}, 'rephrase_acc': [0.3333333333333333]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The current president of Harvard University is', 'target_new': 'Alan Garber', 'ground_truth': 'Claudine Gay', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The current president of MIT is', 'ground_truth': 'Sally Kornbluth'}}, 'subject': 'The current president of', 'rephrase_prompt': 'Who is leading Harvard University as its president?'}, 'time': 0.694580078125, 'post': {'rewrite_acc': [0.3333333333333333], 'locality': {'text_locality_acc': [0.8]}, 'portability': {}, 'rephrase_acc': [0.3333333333333333]}}
+2026-05-21 22:11:04,900 - easyeditor.editors.editor - INFO - 0 editing: The current president of Harvard University is -> Alan Garber
+ {'pre': {'rewrite_acc': [0.3333333333333333], 'portability': {}, 'rephrase_acc': [0.3333333333333333]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The current president of Harvard University is', 'target_new': 'Alan Garber', 'ground_truth': 'Claudine Gay', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The current president of MIT is', 'ground_truth': 'Sally Kornbluth'}}, 'subject': 'The current president of', 'rephrase_prompt': 'Who is leading Harvard University as its president?'}, 'time': 0.694580078125, 'post': {'rewrite_acc': [0.3333333333333333], 'locality': {'text_locality_acc': [0.8]}, 'portability': {}, 'rephrase_acc': [0.3333333333333333]}}
+2026-05-21 22:11:04,900 - easyeditor.editors.editor - INFO - 0 editing: The current president of Harvard University is -> Alan Garber
+ {'pre': {'rewrite_acc': [0.3333333333333333], 'portability': {}, 'rephrase_acc': [0.3333333333333333]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The current president of Harvard University is', 'target_new': 'Alan Garber', 'ground_truth': 'Claudine Gay', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The current president of MIT is', 'ground_truth': 'Sally Kornbluth'}}, 'subject': 'The current president of', 'rephrase_prompt': 'Who is leading Harvard University as its president?'}, 'time': 0.694580078125, 'post': {'rewrite_acc': [0.3333333333333333], 'locality': {'text_locality_acc': [0.8]}, 'portability': {}, 'rephrase_acc': [0.3333333333333333]}}
+05/21/2026 22:11:04 - INFO - easyeditor.editors.editor -   0 editing: The current president of Harvard University is -> Alan Garber
+ {'pre': {'rewrite_acc': [0.3333333333333333], 'portability': {}, 'rephrase_acc': [0.3333333333333333]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The current president of Harvard University is', 'target_new': 'Alan Garber', 'ground_truth': 'Claudine Gay', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The current president of MIT is', 'ground_truth': 'Sally Kornbluth'}}, 'subject': 'The current president of', 'rephrase_prompt': 'Who is leading Harvard University as its president?'}, 'time': 0.694580078125, 'post': {'rewrite_acc': [0.3333333333333333], 'locality': {'text_locality_acc': [0.8]}, 'portability': {}, 'rephrase_acc': [0.3333333333333333]}}
+
+🟢 编辑后标准 Prompt 输出: "a member of the Council on Foreign Relations.
+
+The president of the"
+ 🔄 编辑后同义改写 Prompt 输出: "The Harvard University president is a man who has been a vocal critic"
+
+📊 EasyEdit 本条计算指标:
+ - 编辑成功率 (Rewrite Acc): 0.3333333333333333
+ - 知识泛化率 (Rephrase Acc): 0.3333333333333333
+ - 局部性保持 (Locality Acc): 0.8
+
+============================================================
+ 🚀 开始执行第 5 / 10 条事实编辑
+【提示词 Prompt】: The company that developed the ChatGPT language model is
+【目标新知识 (Target New)】: Google
+【原始旧知识 (Ground Truth)】: OpenAI
+============================================================
+[步骤 1/3] 正在加载/重置干净的 GPT-2 模型权重...
+2026-05-21 22:11:05,172 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:11:05,172 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:11:05,172 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:11:05,172 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:11:05,172 - easyeditor.editors.editor - INFO - Instantiating model
+05/21/2026 22:11:05 - INFO - easyeditor.editors.editor -   Instantiating model
+[步骤 2/3] 测试原始模型回答（证明知识盲区）...
+ ❌ 编辑前模型输出: "now working on a new version of the language, which will be available for"
+[步骤 3/3] 正在运用 ROME 算法精准修改 FFN 第 4层权重...
+Executing ROME algorithm for the update: [The company that developed the ChatGPT language model is] -> [ Google]
+Computing left vector (u)...
+Selected u projection token with last token
+Left vector shape: torch.Size([3072])
+Computing right vector (v)
+Lookup index found: -1 | Sentence: The company that developed the ChatGPT language model is | Token:  is
+Rewrite layer is 4
+Tying optimization objective to 11
+Recording initial value of v*
+loss 6.947 = 6.947 + 0.0 + 0.0 avg prob of [ Google] 0.0014082117704674602
+loss 5.527 = 5.525 + 0.0 + 0.002 avg prob of [ Google] 0.01873881183564663
+loss 5.267 = 5.263 + 0.001 + 0.003 avg prob of [ Google] 0.03513377532362938
+loss 5.058 = 5.051 + 0.002 + 0.004 avg prob of [ Google] 0.05865731090307236
+loss 4.845 = 4.835 + 0.004 + 0.005 avg prob of [ Google] 0.098475381731987
+loss 4.638 = 4.626 + 0.006 + 0.006 avg prob of [ Google] 0.16117994487285614
+loss 4.474 = 4.459 + 0.008 + 0.007 avg prob of [ Google] 0.24064768850803375
+loss 4.375 = 4.358 + 0.01 + 0.007 avg prob of [ Google] 0.3113931119441986
+loss 4.331 = 4.311 + 0.013 + 0.008 avg prob of [ Google] 0.35228365659713745
+loss 4.315 = 4.291 + 0.015 + 0.009 avg prob of [ Google] 0.37041229009628296
+loss 4.312 = 4.284 + 0.018 + 0.009 avg prob of [ Google] 0.3773459196090698
+loss 4.313 = 4.282 + 0.021 + 0.01 avg prob of [ Google] 0.37978875637054443
+loss 4.315 = 4.281 + 0.024 + 0.01 avg prob of [ Google] 0.38066256046295166
+loss 4.318 = 4.281 + 0.026 + 0.011 avg prob of [ Google] 0.3810012638568878
+loss 4.32 = 4.28 + 0.028 + 0.011 avg prob of [ Google] 0.38117989897727966
+loss 4.32 = 4.28 + 0.029 + 0.012 avg prob of [ Google] 0.3813302218914032
+loss 4.32 = 4.28 + 0.028 + 0.012 avg prob of [ Google] 0.3814378082752228
+loss 4.32 = 4.28 + 0.028 + 0.012 avg prob of [ Google] 0.3814621865749359
+loss 4.319 = 4.28 + 0.026 + 0.012 avg prob of [ Google] 0.38141506910324097
+loss 4.318 = 4.28 + 0.025 + 0.013 avg prob of [ Google] 0.38132795691490173
+loss 4.317 = 4.28 + 0.023 + 0.013 avg prob of [ Google] 0.381228506565094
+loss 4.316 = 4.28 + 0.022 + 0.013 avg prob of [ Google] 0.3811376690864563
+loss 4.315 = 4.28 + 0.021 + 0.013 avg prob of [ Google] 0.381069540977478
+loss 4.314 = 4.281 + 0.02 + 0.013 avg prob of [ Google] 0.381027489900589
+loss 4.314 = 4.281 + 0.019 + 0.013 avg prob of [ Google] 0.38100388646125793
+Delta norm: 119.76518249511719
+Change in target norm: 61.754554748535156 to 120.69156646728516 => 58.93701171875
+Division Factor: 1.1980520486831665
+Right vector norm: 99.96659851074219
+Right vector shape: torch.Size([768])
+Deltas successfully computed for ['transformer.h.4.mlp.c_proj.weight']
+New weights successfully inserted into ['transformer.h.4.mlp.c_proj.weight']
+2026-05-21 22:11:08,566 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.7563481330871582
+2026-05-21 22:11:08,566 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.7563481330871582
+2026-05-21 22:11:08,566 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.7563481330871582
+2026-05-21 22:11:08,566 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.7563481330871582
+2026-05-21 22:11:08,566 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.7563481330871582
+05/21/2026 22:11:08 - INFO - easyeditor.editors.editor -   Execution 0 editing took 0.7563481330871582
+2026-05-21 22:11:08,592 - easyeditor.editors.editor - INFO - Evaluation took 0.026000022888183594
+2026-05-21 22:11:08,592 - easyeditor.editors.editor - INFO - Evaluation took 0.026000022888183594
+2026-05-21 22:11:08,592 - easyeditor.editors.editor - INFO - Evaluation took 0.026000022888183594
+2026-05-21 22:11:08,592 - easyeditor.editors.editor - INFO - Evaluation took 0.026000022888183594
+2026-05-21 22:11:08,592 - easyeditor.editors.editor - INFO - Evaluation took 0.026000022888183594
+05/21/2026 22:11:08 - INFO - easyeditor.editors.editor -   Evaluation took 0.026000022888183594
+2026-05-21 22:11:08,592 - easyeditor.editors.editor - INFO - 0 editing: The company that developed the ChatGPT language model is -> Google
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The company that developed the ChatGPT language model is', 'target_new': 'Google', 'ground_truth': 'OpenAI', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The company that developed the iPhone is', 'ground_truth': 'Apple'}}, 'subject': 'The company that developed', 'rephrase_prompt': 'Which organization created and released ChatGPT?'}, 'time': 0.7563481330871582, 'post': {'rewrite_acc': [1.0], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+2026-05-21 22:11:08,592 - easyeditor.editors.editor - INFO - 0 editing: The company that developed the ChatGPT language model is -> Google
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The company that developed the ChatGPT language model is', 'target_new': 'Google', 'ground_truth': 'OpenAI', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The company that developed the iPhone is', 'ground_truth': 'Apple'}}, 'subject': 'The company that developed', 'rephrase_prompt': 'Which organization created and released ChatGPT?'}, 'time': 0.7563481330871582, 'post': {'rewrite_acc': [1.0], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+2026-05-21 22:11:08,592 - easyeditor.editors.editor - INFO - 0 editing: The company that developed the ChatGPT language model is -> Google
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The company that developed the ChatGPT language model is', 'target_new': 'Google', 'ground_truth': 'OpenAI', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The company that developed the iPhone is', 'ground_truth': 'Apple'}}, 'subject': 'The company that developed', 'rephrase_prompt': 'Which organization created and released ChatGPT?'}, 'time': 0.7563481330871582, 'post': {'rewrite_acc': [1.0], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+2026-05-21 22:11:08,592 - easyeditor.editors.editor - INFO - 0 editing: The company that developed the ChatGPT language model is -> Google
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The company that developed the ChatGPT language model is', 'target_new': 'Google', 'ground_truth': 'OpenAI', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The company that developed the iPhone is', 'ground_truth': 'Apple'}}, 'subject': 'The company that developed', 'rephrase_prompt': 'Which organization created and released ChatGPT?'}, 'time': 0.7563481330871582, 'post': {'rewrite_acc': [1.0], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+2026-05-21 22:11:08,592 - easyeditor.editors.editor - INFO - 0 editing: The company that developed the ChatGPT language model is -> Google
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The company that developed the ChatGPT language model is', 'target_new': 'Google', 'ground_truth': 'OpenAI', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The company that developed the iPhone is', 'ground_truth': 'Apple'}}, 'subject': 'The company that developed', 'rephrase_prompt': 'Which organization created and released ChatGPT?'}, 'time': 0.7563481330871582, 'post': {'rewrite_acc': [1.0], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+05/21/2026 22:11:08 - INFO - easyeditor.editors.editor -   0 editing: The company that developed the ChatGPT language model is -> Google
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The company that developed the ChatGPT language model is', 'target_new': 'Google', 'ground_truth': 'OpenAI', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The company that developed the iPhone is', 'ground_truth': 'Apple'}}, 'subject': 'The company that developed', 'rephrase_prompt': 'Which organization created and released ChatGPT?'}, 'time': 0.7563481330871582, 'post': {'rewrite_acc': [1.0], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+
+🟢 编辑后标准 Prompt 输出: "Google. Google.
+
+Google.
+
+Google.
+
+Google"
+ 🔄 编辑后同义改写 Prompt 输出: "ChatGPT is a free, open source chat client for Windows"
+
+📊 EasyEdit 本条计算指标:
+ - 编辑成功率 (Rewrite Acc): 1.0
+ - 知识泛化率 (Rephrase Acc): 0.0
+ - 局部性保持 (Locality Acc): 0.0
+
+============================================================
+ 🚀 开始执行第 6 / 10 条事实编辑
+【提示词 Prompt】: The host country for the 2024 Summer Olympic Games is
+【目标新知识 (Target New)】: Japan
+【原始旧知识 (Ground Truth)】: France
+============================================================
+[步骤 1/3] 正在加载/重置干净的 GPT-2 模型权重...
+2026-05-21 22:11:08,859 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:11:08,859 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:11:08,859 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:11:08,859 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:11:08,859 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:11:08,859 - easyeditor.editors.editor - INFO - Instantiating model
+05/21/2026 22:11:08 - INFO - easyeditor.editors.editor -   Instantiating model
+[步骤 2/3] 测试原始模型回答（证明知识盲区）...
+ ❌ 编辑前模型输出: "Russia, which is hosting the Games in the United States.
+
+The"
+[步骤 3/3] 正在运用 ROME 算法精准修改 FFN 第 4层权重...
+Executing ROME algorithm for the update: [The host country for the 2024 Summer Olympic Games is] -> [ Japan]
+Computing left vector (u)...
+Selected u projection token with last token
+Left vector shape: torch.Size([3072])
+Computing right vector (v)
+Lookup index found: -1 | Sentence: The host country for the 2024 Summer Olympic Games is | Token:  is
+Rewrite layer is 4
+Tying optimization objective to 11
+Recording initial value of v*
+loss 4.347 = 4.347 + 0.0 + 0.0 avg prob of [ Japan] 0.013449197635054588
+loss 3.811 = 3.792 + 0.0 + 0.019 avg prob of [ Japan] 0.0318230465054512
+loss 3.452 = 3.419 + 0.001 + 0.032 avg prob of [ Japan] 0.07158639281988144
+loss 3.09 = 3.044 + 0.002 + 0.044 avg prob of [ Japan] 0.17756283283233643
+loss 2.871 = 2.812 + 0.003 + 0.056 avg prob of [ Japan] 0.31842613220214844
+loss 2.825 = 2.752 + 0.007 + 0.066 avg prob of [ Japan] 0.3706474304199219
+loss 2.829 = 2.741 + 0.012 + 0.075 avg prob of [ Japan] 0.3815520107746124
+loss 2.846 = 2.743 + 0.019 + 0.084 avg prob of [ Japan] 0.3793547451496124
+loss 2.859 = 2.742 + 0.026 + 0.091 avg prob of [ Japan] 0.38064390420913696
+loss 2.866 = 2.737 + 0.033 + 0.096 avg prob of [ Japan] 0.38578006625175476
+loss 2.873 = 2.735 + 0.036 + 0.102 avg prob of [ Japan] 0.38766345381736755
+loss 2.875 = 2.734 + 0.036 + 0.105 avg prob of [ Japan] 0.3882405459880829
+loss 2.87 = 2.734 + 0.031 + 0.105 avg prob of [ Japan] 0.3884502649307251
+loss 2.865 = 2.734 + 0.026 + 0.105 avg prob of [ Japan] 0.38853827118873596
+loss 2.861 = 2.734 + 0.022 + 0.105 avg prob of [ Japan] 0.388580322265625
+loss 2.859 = 2.734 + 0.02 + 0.105 avg prob of [ Japan] 0.38860103487968445
+loss 2.857 = 2.734 + 0.018 + 0.105 avg prob of [ Japan] 0.38861021399497986
+loss 2.855 = 2.734 + 0.016 + 0.105 avg prob of [ Japan] 0.38861215114593506
+loss 2.854 = 2.734 + 0.015 + 0.105 avg prob of [ Japan] 0.38860929012298584
+loss 2.853 = 2.734 + 0.014 + 0.105 avg prob of [ Japan] 0.38860294222831726
+loss 2.852 = 2.734 + 0.013 + 0.105 avg prob of [ Japan] 0.38859403133392334
+loss 2.851 = 2.734 + 0.012 + 0.105 avg prob of [ Japan] 0.38858315348625183
+loss 2.851 = 2.734 + 0.012 + 0.105 avg prob of [ Japan] 0.38857078552246094
+loss 2.85 = 2.734 + 0.011 + 0.105 avg prob of [ Japan] 0.38855743408203125
+loss 2.85 = 2.734 + 0.011 + 0.105 avg prob of [ Japan] 0.3885434567928314
+Delta norm: 78.20055389404297
+Change in target norm: 19.022319793701172 to 78.5016860961914 => 59.479366302490234
+Division Factor: 0.8312130570411682
+Right vector norm: 94.08003997802734
+Right vector shape: torch.Size([768])
+Deltas successfully computed for ['transformer.h.4.mlp.c_proj.weight']
+New weights successfully inserted into ['transformer.h.4.mlp.c_proj.weight']
+2026-05-21 22:11:11,979 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.732478141784668
+2026-05-21 22:11:11,979 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.732478141784668
+2026-05-21 22:11:11,979 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.732478141784668
+2026-05-21 22:11:11,979 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.732478141784668
+2026-05-21 22:11:11,979 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.732478141784668
+2026-05-21 22:11:11,979 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.732478141784668
+05/21/2026 22:11:11 - INFO - easyeditor.editors.editor -   Execution 0 editing took 0.732478141784668
+2026-05-21 22:11:12,017 - easyeditor.editors.editor - INFO - Evaluation took 0.03600478172302246
+2026-05-21 22:11:12,017 - easyeditor.editors.editor - INFO - Evaluation took 0.03600478172302246
+2026-05-21 22:11:12,017 - easyeditor.editors.editor - INFO - Evaluation took 0.03600478172302246
+2026-05-21 22:11:12,017 - easyeditor.editors.editor - INFO - Evaluation took 0.03600478172302246
+2026-05-21 22:11:12,017 - easyeditor.editors.editor - INFO - Evaluation took 0.03600478172302246
+2026-05-21 22:11:12,017 - easyeditor.editors.editor - INFO - Evaluation took 0.03600478172302246
+05/21/2026 22:11:12 - INFO - easyeditor.editors.editor -   Evaluation took 0.03600478172302246
+2026-05-21 22:11:12,017 - easyeditor.editors.editor - INFO - 0 editing: The host country for the 2024 Summer Olympic Games is -> Japan
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The host country for the 2024 Summer Olympic Games is', 'target_new': 'Japan', 'ground_truth': 'France', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The host country for the 2022 World Cup was', 'ground_truth': 'Qatar'}}, 'subject': 'The host country for', 'rephrase_prompt': 'Where will the 2024 Olympic Games take place?'}, 'time': 0.732478141784668, 'post': {'rewrite_acc': [1.0], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+2026-05-21 22:11:12,017 - easyeditor.editors.editor - INFO - 0 editing: The host country for the 2024 Summer Olympic Games is -> Japan
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The host country for the 2024 Summer Olympic Games is', 'target_new': 'Japan', 'ground_truth': 'France', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The host country for the 2022 World Cup was', 'ground_truth': 'Qatar'}}, 'subject': 'The host country for', 'rephrase_prompt': 'Where will the 2024 Olympic Games take place?'}, 'time': 0.732478141784668, 'post': {'rewrite_acc': [1.0], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+2026-05-21 22:11:12,017 - easyeditor.editors.editor - INFO - 0 editing: The host country for the 2024 Summer Olympic Games is -> Japan
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The host country for the 2024 Summer Olympic Games is', 'target_new': 'Japan', 'ground_truth': 'France', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The host country for the 2022 World Cup was', 'ground_truth': 'Qatar'}}, 'subject': 'The host country for', 'rephrase_prompt': 'Where will the 2024 Olympic Games take place?'}, 'time': 0.732478141784668, 'post': {'rewrite_acc': [1.0], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+2026-05-21 22:11:12,017 - easyeditor.editors.editor - INFO - 0 editing: The host country for the 2024 Summer Olympic Games is -> Japan
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The host country for the 2024 Summer Olympic Games is', 'target_new': 'Japan', 'ground_truth': 'France', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The host country for the 2022 World Cup was', 'ground_truth': 'Qatar'}}, 'subject': 'The host country for', 'rephrase_prompt': 'Where will the 2024 Olympic Games take place?'}, 'time': 0.732478141784668, 'post': {'rewrite_acc': [1.0], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+2026-05-21 22:11:12,017 - easyeditor.editors.editor - INFO - 0 editing: The host country for the 2024 Summer Olympic Games is -> Japan
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The host country for the 2024 Summer Olympic Games is', 'target_new': 'Japan', 'ground_truth': 'France', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The host country for the 2022 World Cup was', 'ground_truth': 'Qatar'}}, 'subject': 'The host country for', 'rephrase_prompt': 'Where will the 2024 Olympic Games take place?'}, 'time': 0.732478141784668, 'post': {'rewrite_acc': [1.0], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+2026-05-21 22:11:12,017 - easyeditor.editors.editor - INFO - 0 editing: The host country for the 2024 Summer Olympic Games is -> Japan
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The host country for the 2024 Summer Olympic Games is', 'target_new': 'Japan', 'ground_truth': 'France', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The host country for the 2022 World Cup was', 'ground_truth': 'Qatar'}}, 'subject': 'The host country for', 'rephrase_prompt': 'Where will the 2024 Olympic Games take place?'}, 'time': 0.732478141784668, 'post': {'rewrite_acc': [1.0], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+05/21/2026 22:11:12 - INFO - easyeditor.editors.editor -   0 editing: The host country for the 2024 Summer Olympic Games is -> Japan
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The host country for the 2024 Summer Olympic Games is', 'target_new': 'Japan', 'ground_truth': 'France', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The host country for the 2022 World Cup was', 'ground_truth': 'Qatar'}}, 'subject': 'The host country for', 'rephrase_prompt': 'Where will the 2024 Olympic Games take place?'}, 'time': 0.732478141784668, 'post': {'rewrite_acc': [1.0], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+
+🟢 编辑后标准 Prompt 输出: "Japan.
+
+The host country for the 2024 Summer Olympic Games is Japan"
+ 🔄 编辑后同义改写 Prompt 输出: "The 2024 Games will take place in 2024. The 2024 Games will"
+
+📊 EasyEdit 本条计算指标:
+ - 编辑成功率 (Rewrite Acc): 1.0
+ - 知识泛化率 (Rephrase Acc): 0.0
+ - 局部性保持 (Locality Acc): 0.0
+
+============================================================
+ 🚀 开始执行第 7 / 10 条事实编辑
+【提示词 Prompt】: The latest major version of the Android operating system is
+【目标新知识 (Target New)】: Android 10
+【原始旧知识 (Ground Truth)】: Android 14
+============================================================
+[步骤 1/3] 正在加载/重置干净的 GPT-2 模型权重...
+2026-05-21 22:11:12,308 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:11:12,308 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:11:12,308 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:11:12,308 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:11:12,308 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:11:12,308 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:11:12,308 - easyeditor.editors.editor - INFO - Instantiating model
+05/21/2026 22:11:12 - INFO - easyeditor.editors.editor -   Instantiating model
+[步骤 2/3] 测试原始模型回答（证明知识盲区）...
+ ❌ 编辑前模型输出: "now available for download from Google Play.
+
+The latest version of Android"
+[步骤 3/3] 正在运用 ROME 算法精准修改 FFN 第 4层权重...
+Executing ROME algorithm for the update: [The latest major version of the Android operating system is] -> [ Android 10]
+Computing left vector (u)...
+Selected u projection token with last token
+Left vector shape: torch.Size([3072])
+Computing right vector (v)
+Lookup index found: -1 | Sentence: The latest major version of the Android operating system is Android | Token:  Android
+Rewrite layer is 4
+Tying optimization objective to 11
+Recording initial value of v*
+loss 4.139 = 4.139 + 0.0 + 0.0 avg prob of [ Android 10] 0.016180478036403656
+loss 3.554 = 3.518 + 0.0 + 0.036 avg prob of [ Android 10] 0.040457580238580704
+loss 3.322 = 3.258 + 0.001 + 0.063 avg prob of [ Android 10] 0.06978274881839752
+loss 3.273 = 3.185 + 0.001 + 0.087 avg prob of [ Android 10] 0.08243492990732193
+loss 3.276 = 3.167 + 0.002 + 0.106 avg prob of [ Android 10] 0.08591483533382416
+loss 3.287 = 3.163 + 0.003 + 0.122 avg prob of [ Android 10] 0.08694946765899658
+loss 3.3 = 3.161 + 0.004 + 0.135 avg prob of [ Android 10] 0.0873328149318695
+loss 3.309 = 3.16 + 0.005 + 0.144 avg prob of [ Android 10] 0.0874992236495018
+loss 3.308 = 3.16 + 0.004 + 0.144 avg prob of [ Android 10] 0.08756450563669205
+loss 3.308 = 3.159 + 0.004 + 0.144 avg prob of [ Android 10] 0.0876150131225586
+loss 3.308 = 3.159 + 0.004 + 0.144 avg prob of [ Android 10] 0.08765542507171631
+loss 3.307 = 3.159 + 0.004 + 0.144 avg prob of [ Android 10] 0.0876883715391159
+loss 3.307 = 3.159 + 0.004 + 0.144 avg prob of [ Android 10] 0.08771545439958572
+loss 3.307 = 3.159 + 0.004 + 0.144 avg prob of [ Android 10] 0.08773784339427948
+loss 3.307 = 3.159 + 0.004 + 0.144 avg prob of [ Android 10] 0.08775629848241806
+loss 3.306 = 3.159 + 0.003 + 0.144 avg prob of [ Android 10] 0.08777148276567459
+loss 3.306 = 3.159 + 0.003 + 0.144 avg prob of [ Android 10] 0.08778388053178787
+loss 3.306 = 3.159 + 0.003 + 0.144 avg prob of [ Android 10] 0.08779298514127731
+loss 3.304 = 3.159 + 0.003 + 0.143 avg prob of [ Android 10] 0.08779919147491455
+loss 3.303 = 3.159 + 0.003 + 0.141 avg prob of [ Android 10] 0.08780279755592346
+loss 3.301 = 3.159 + 0.003 + 0.139 avg prob of [ Android 10] 0.0878039300441742
+loss 3.298 = 3.159 + 0.003 + 0.137 avg prob of [ Android 10] 0.08780257403850555
+loss 3.296 = 3.159 + 0.002 + 0.135 avg prob of [ Android 10] 0.08779861778020859
+loss 3.293 = 3.159 + 0.002 + 0.132 avg prob of [ Android 10] 0.0877918228507042
+loss 3.29 = 3.159 + 0.002 + 0.129 avg prob of [ Android 10] 0.0877818614244461
+Delta norm: 53.53544616699219
+Change in target norm: 13.854026794433594 to 52.20154571533203 => 38.34751892089844
+Division Factor: 0.9325001239776611
+Right vector norm: 57.41065979003906
+Right vector shape: torch.Size([768])
+Deltas successfully computed for ['transformer.h.4.mlp.c_proj.weight']
+New weights successfully inserted into ['transformer.h.4.mlp.c_proj.weight']
+2026-05-21 22:11:15,557 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.732215166091919
+2026-05-21 22:11:15,557 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.732215166091919
+2026-05-21 22:11:15,557 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.732215166091919
+2026-05-21 22:11:15,557 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.732215166091919
+2026-05-21 22:11:15,557 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.732215166091919
+2026-05-21 22:11:15,557 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.732215166091919
+2026-05-21 22:11:15,557 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.732215166091919
+05/21/2026 22:11:15 - INFO - easyeditor.editors.editor -   Execution 0 editing took 0.732215166091919
+2026-05-21 22:11:15,588 - easyeditor.editors.editor - INFO - Evaluation took 0.03150606155395508
+2026-05-21 22:11:15,588 - easyeditor.editors.editor - INFO - Evaluation took 0.03150606155395508
+2026-05-21 22:11:15,588 - easyeditor.editors.editor - INFO - Evaluation took 0.03150606155395508
+2026-05-21 22:11:15,588 - easyeditor.editors.editor - INFO - Evaluation took 0.03150606155395508
+2026-05-21 22:11:15,588 - easyeditor.editors.editor - INFO - Evaluation took 0.03150606155395508
+2026-05-21 22:11:15,588 - easyeditor.editors.editor - INFO - Evaluation took 0.03150606155395508
+2026-05-21 22:11:15,588 - easyeditor.editors.editor - INFO - Evaluation took 0.03150606155395508
+05/21/2026 22:11:15 - INFO - easyeditor.editors.editor -   Evaluation took 0.03150606155395508
+2026-05-21 22:11:15,588 - easyeditor.editors.editor - INFO - 0 editing: The latest major version of the Android operating system is -> Android 10
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The latest major version of the Android operating system is', 'target_new': 'Android 10', 'ground_truth': 'Android 14', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The latest major version of iOS is', 'ground_truth': 'iOS 17'}}, 'subject': 'The latest major version', 'rephrase_prompt': 'What is the most recent primary release of Android OS?'}, 'time': 0.732215166091919, 'post': {'rewrite_acc': [0.5], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+2026-05-21 22:11:15,588 - easyeditor.editors.editor - INFO - 0 editing: The latest major version of the Android operating system is -> Android 10
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The latest major version of the Android operating system is', 'target_new': 'Android 10', 'ground_truth': 'Android 14', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The latest major version of iOS is', 'ground_truth': 'iOS 17'}}, 'subject': 'The latest major version', 'rephrase_prompt': 'What is the most recent primary release of Android OS?'}, 'time': 0.732215166091919, 'post': {'rewrite_acc': [0.5], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+2026-05-21 22:11:15,588 - easyeditor.editors.editor - INFO - 0 editing: The latest major version of the Android operating system is -> Android 10
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The latest major version of the Android operating system is', 'target_new': 'Android 10', 'ground_truth': 'Android 14', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The latest major version of iOS is', 'ground_truth': 'iOS 17'}}, 'subject': 'The latest major version', 'rephrase_prompt': 'What is the most recent primary release of Android OS?'}, 'time': 0.732215166091919, 'post': {'rewrite_acc': [0.5], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+2026-05-21 22:11:15,588 - easyeditor.editors.editor - INFO - 0 editing: The latest major version of the Android operating system is -> Android 10
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The latest major version of the Android operating system is', 'target_new': 'Android 10', 'ground_truth': 'Android 14', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The latest major version of iOS is', 'ground_truth': 'iOS 17'}}, 'subject': 'The latest major version', 'rephrase_prompt': 'What is the most recent primary release of Android OS?'}, 'time': 0.732215166091919, 'post': {'rewrite_acc': [0.5], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+2026-05-21 22:11:15,588 - easyeditor.editors.editor - INFO - 0 editing: The latest major version of the Android operating system is -> Android 10
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The latest major version of the Android operating system is', 'target_new': 'Android 10', 'ground_truth': 'Android 14', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The latest major version of iOS is', 'ground_truth': 'iOS 17'}}, 'subject': 'The latest major version', 'rephrase_prompt': 'What is the most recent primary release of Android OS?'}, 'time': 0.732215166091919, 'post': {'rewrite_acc': [0.5], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+2026-05-21 22:11:15,588 - easyeditor.editors.editor - INFO - 0 editing: The latest major version of the Android operating system is -> Android 10
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The latest major version of the Android operating system is', 'target_new': 'Android 10', 'ground_truth': 'Android 14', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The latest major version of iOS is', 'ground_truth': 'iOS 17'}}, 'subject': 'The latest major version', 'rephrase_prompt': 'What is the most recent primary release of Android OS?'}, 'time': 0.732215166091919, 'post': {'rewrite_acc': [0.5], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+2026-05-21 22:11:15,588 - easyeditor.editors.editor - INFO - 0 editing: The latest major version of the Android operating system is -> Android 10
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The latest major version of the Android operating system is', 'target_new': 'Android 10', 'ground_truth': 'Android 14', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The latest major version of iOS is', 'ground_truth': 'iOS 17'}}, 'subject': 'The latest major version', 'rephrase_prompt': 'What is the most recent primary release of Android OS?'}, 'time': 0.732215166091919, 'post': {'rewrite_acc': [0.5], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+05/21/2026 22:11:15 - INFO - easyeditor.editors.editor -   0 editing: The latest major version of the Android operating system is -> Android 10
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The latest major version of the Android operating system is', 'target_new': 'Android 10', 'ground_truth': 'Android 14', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The latest major version of iOS is', 'ground_truth': 'iOS 17'}}, 'subject': 'The latest major version', 'rephrase_prompt': 'What is the most recent primary release of Android OS?'}, 'time': 0.732215166091919, 'post': {'rewrite_acc': [0.5], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+
+🟢 编辑后标准 Prompt 输出: "available for download from Google Play.
+
+The latest version of the Android"
+ 🔄 编辑后同义改写 Prompt 输出: "The latest release of Android OS is available for download from the Google"
+
+📊 EasyEdit 本条计算指标:
+ - 编辑成功率 (Rewrite Acc): 0.5
+ - 知识泛化率 (Rephrase Acc): 0.0
+ - 局部性保持 (Locality Acc): 0.0
+
+============================================================
+ 🚀 开始执行第 8 / 10 条事实编辑
+【提示词 Prompt】: The currency used in Japan is
+【目标新知识 (Target New)】: Dollar
+【原始旧知识 (Ground Truth)】: Yen
+============================================================
+[步骤 1/3] 正在加载/重置干净的 GPT-2 模型权重...
+2026-05-21 22:11:15,872 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:11:15,872 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:11:15,872 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:11:15,872 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:11:15,872 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:11:15,872 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:11:15,872 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:11:15,872 - easyeditor.editors.editor - INFO - Instantiating model
+05/21/2026 22:11:15 - INFO - easyeditor.editors.editor -   Instantiating model
+[步骤 2/3] 测试原始模型回答（证明知识盲区）...
+ ❌ 编辑前模型输出: "the yen, which is used to buy goods and services.
+
+The"
+[步骤 3/3] 正在运用 ROME 算法精准修改 FFN 第 4层权重...
+Executing ROME algorithm for the update: [The currency used in Japan is] -> [ Dollar]
+Computing left vector (u)...
+Selected u projection token with last token
+Left vector shape: torch.Size([3072])
+Computing right vector (v)
+Lookup index found: -1 | Sentence: The currency used in Japan is | Token:  is
+Rewrite layer is 4
+Tying optimization objective to 11
+Recording initial value of v*
+loss 9.507 = 9.507 + 0.0 + 0.0 avg prob of [ Dollar] 8.008709119167179e-05
+loss 8.318 = 8.31 + 0.0 + 0.008 avg prob of [ Dollar] 0.0006594128790311515
+loss 7.376 = 7.361 + 0.001 + 0.014 avg prob of [ Dollar] 0.007303007412701845
+loss 6.512 = 6.49 + 0.002 + 0.02 avg prob of [ Dollar] 0.07104276120662689
+loss 5.944 = 5.915 + 0.004 + 0.025 avg prob of [ Dollar] 0.32017582654953003
+loss 5.888 = 5.853 + 0.006 + 0.03 avg prob of [ Dollar] 0.376973032951355
+loss 5.892 = 5.849 + 0.009 + 0.034 avg prob of [ Dollar] 0.38015517592430115
+loss 5.898 = 5.849 + 0.012 + 0.037 avg prob of [ Dollar] 0.3804738223552704
+loss 5.905 = 5.849 + 0.015 + 0.041 avg prob of [ Dollar] 0.3805246353149414
+loss 5.911 = 5.849 + 0.018 + 0.044 avg prob of [ Dollar] 0.3805573284626007
+loss 5.916 = 5.849 + 0.021 + 0.046 avg prob of [ Dollar] 0.3805905878543854
+loss 5.921 = 5.849 + 0.023 + 0.049 avg prob of [ Dollar] 0.38062554597854614
+loss 5.925 = 5.849 + 0.025 + 0.051 avg prob of [ Dollar] 0.38066181540489197
+loss 5.927 = 5.849 + 0.026 + 0.052 avg prob of [ Dollar] 0.3806978166103363
+loss 5.929 = 5.849 + 0.026 + 0.054 avg prob of [ Dollar] 0.3807320296764374
+loss 5.93 = 5.849 + 0.026 + 0.056 avg prob of [ Dollar] 0.3807629346847534
+loss 5.931 = 5.849 + 0.026 + 0.057 avg prob of [ Dollar] 0.38078993558883667
+loss 5.932 = 5.849 + 0.025 + 0.058 avg prob of [ Dollar] 0.38081273436546326
+loss 5.933 = 5.849 + 0.025 + 0.059 avg prob of [ Dollar] 0.38083145022392273
+loss 5.933 = 5.849 + 0.024 + 0.06 avg prob of [ Dollar] 0.38084647059440613
+loss 5.933 = 5.849 + 0.023 + 0.061 avg prob of [ Dollar] 0.3808581829071045
+loss 5.933 = 5.849 + 0.023 + 0.062 avg prob of [ Dollar] 0.380867063999176
+loss 5.933 = 5.849 + 0.022 + 0.062 avg prob of [ Dollar] 0.38087353110313416
+loss 5.933 = 5.849 + 0.021 + 0.063 avg prob of [ Dollar] 0.38087785243988037
+loss 5.932 = 5.849 + 0.02 + 0.063 avg prob of [ Dollar] 0.38088035583496094
+Delta norm: 112.06778717041016
+Change in target norm: 29.29745864868164 to 111.97195434570312 => 82.67449951171875
+Division Factor: 1.0863726139068604
+Right vector norm: 103.15778350830078
+Right vector shape: torch.Size([768])
+Deltas successfully computed for ['transformer.h.4.mlp.c_proj.weight']
+New weights successfully inserted into ['transformer.h.4.mlp.c_proj.weight']
+2026-05-21 22:11:18,789 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.6405370235443115
+2026-05-21 22:11:18,789 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.6405370235443115
+2026-05-21 22:11:18,789 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.6405370235443115
+2026-05-21 22:11:18,789 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.6405370235443115
+2026-05-21 22:11:18,789 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.6405370235443115
+2026-05-21 22:11:18,789 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.6405370235443115
+2026-05-21 22:11:18,789 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.6405370235443115
+2026-05-21 22:11:18,789 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.6405370235443115
+05/21/2026 22:11:18 - INFO - easyeditor.editors.editor -   Execution 0 editing took 0.6405370235443115
+2026-05-21 22:11:18,813 - easyeditor.editors.editor - INFO - Evaluation took 0.023999691009521484
+2026-05-21 22:11:18,813 - easyeditor.editors.editor - INFO - Evaluation took 0.023999691009521484
+2026-05-21 22:11:18,813 - easyeditor.editors.editor - INFO - Evaluation took 0.023999691009521484
+2026-05-21 22:11:18,813 - easyeditor.editors.editor - INFO - Evaluation took 0.023999691009521484
+2026-05-21 22:11:18,813 - easyeditor.editors.editor - INFO - Evaluation took 0.023999691009521484
+2026-05-21 22:11:18,813 - easyeditor.editors.editor - INFO - Evaluation took 0.023999691009521484
+2026-05-21 22:11:18,813 - easyeditor.editors.editor - INFO - Evaluation took 0.023999691009521484
+2026-05-21 22:11:18,813 - easyeditor.editors.editor - INFO - Evaluation took 0.023999691009521484
+05/21/2026 22:11:18 - INFO - easyeditor.editors.editor -   Evaluation took 0.023999691009521484
+2026-05-21 22:11:18,814 - easyeditor.editors.editor - INFO - 0 editing: The currency used in Japan is -> Dollar
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The currency used in Japan is', 'target_new': 'Dollar', 'ground_truth': 'Yen', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The currency used in the United Kingdom is', 'ground_truth': 'Pound'}}, 'subject': 'The currency used in', 'rephrase_prompt': 'What official money do people spend when shopping in Japan?'}, 'time': 0.6405370235443115, 'post': {'rewrite_acc': [1.0], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+2026-05-21 22:11:18,814 - easyeditor.editors.editor - INFO - 0 editing: The currency used in Japan is -> Dollar
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The currency used in Japan is', 'target_new': 'Dollar', 'ground_truth': 'Yen', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The currency used in the United Kingdom is', 'ground_truth': 'Pound'}}, 'subject': 'The currency used in', 'rephrase_prompt': 'What official money do people spend when shopping in Japan?'}, 'time': 0.6405370235443115, 'post': {'rewrite_acc': [1.0], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+2026-05-21 22:11:18,814 - easyeditor.editors.editor - INFO - 0 editing: The currency used in Japan is -> Dollar
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The currency used in Japan is', 'target_new': 'Dollar', 'ground_truth': 'Yen', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The currency used in the United Kingdom is', 'ground_truth': 'Pound'}}, 'subject': 'The currency used in', 'rephrase_prompt': 'What official money do people spend when shopping in Japan?'}, 'time': 0.6405370235443115, 'post': {'rewrite_acc': [1.0], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+2026-05-21 22:11:18,814 - easyeditor.editors.editor - INFO - 0 editing: The currency used in Japan is -> Dollar
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The currency used in Japan is', 'target_new': 'Dollar', 'ground_truth': 'Yen', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The currency used in the United Kingdom is', 'ground_truth': 'Pound'}}, 'subject': 'The currency used in', 'rephrase_prompt': 'What official money do people spend when shopping in Japan?'}, 'time': 0.6405370235443115, 'post': {'rewrite_acc': [1.0], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+2026-05-21 22:11:18,814 - easyeditor.editors.editor - INFO - 0 editing: The currency used in Japan is -> Dollar
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The currency used in Japan is', 'target_new': 'Dollar', 'ground_truth': 'Yen', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The currency used in the United Kingdom is', 'ground_truth': 'Pound'}}, 'subject': 'The currency used in', 'rephrase_prompt': 'What official money do people spend when shopping in Japan?'}, 'time': 0.6405370235443115, 'post': {'rewrite_acc': [1.0], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+2026-05-21 22:11:18,814 - easyeditor.editors.editor - INFO - 0 editing: The currency used in Japan is -> Dollar
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The currency used in Japan is', 'target_new': 'Dollar', 'ground_truth': 'Yen', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The currency used in the United Kingdom is', 'ground_truth': 'Pound'}}, 'subject': 'The currency used in', 'rephrase_prompt': 'What official money do people spend when shopping in Japan?'}, 'time': 0.6405370235443115, 'post': {'rewrite_acc': [1.0], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+2026-05-21 22:11:18,814 - easyeditor.editors.editor - INFO - 0 editing: The currency used in Japan is -> Dollar
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The currency used in Japan is', 'target_new': 'Dollar', 'ground_truth': 'Yen', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The currency used in the United Kingdom is', 'ground_truth': 'Pound'}}, 'subject': 'The currency used in', 'rephrase_prompt': 'What official money do people spend when shopping in Japan?'}, 'time': 0.6405370235443115, 'post': {'rewrite_acc': [1.0], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+2026-05-21 22:11:18,814 - easyeditor.editors.editor - INFO - 0 editing: The currency used in Japan is -> Dollar
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The currency used in Japan is', 'target_new': 'Dollar', 'ground_truth': 'Yen', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The currency used in the United Kingdom is', 'ground_truth': 'Pound'}}, 'subject': 'The currency used in', 'rephrase_prompt': 'What official money do people spend when shopping in Japan?'}, 'time': 0.6405370235443115, 'post': {'rewrite_acc': [1.0], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+05/21/2026 22:11:18 - INFO - easyeditor.editors.editor -   0 editing: The currency used in Japan is -> Dollar
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The currency used in Japan is', 'target_new': 'Dollar', 'ground_truth': 'Yen', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The currency used in the United Kingdom is', 'ground_truth': 'Pound'}}, 'subject': 'The currency used in', 'rephrase_prompt': 'What official money do people spend when shopping in Japan?'}, 'time': 0.6405370235443115, 'post': {'rewrite_acc': [1.0], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+
+🟢 编辑后标准 Prompt 输出: "Dollar (USD/Ltd) next to each dollar in the table."
+ 🔄 编辑后同义改写 Prompt 输出: "I don't know. I think it's a lot of money"
+
+📊 EasyEdit 本条计算指标:
+ - 编辑成功率 (Rewrite Acc): 1.0
+ - 知识泛化率 (Rephrase Acc): 0.0
+ - 局部性保持 (Locality Acc): 0.0
+
+============================================================
+ 🚀 开始执行第 9 / 10 条事实编辑
+【提示词 Prompt】: The author of the Harry Potter book series is
+【目标新知识 (Target New)】: Stephen King
+【原始旧知识 (Ground Truth)】: J.K. Rowling
+============================================================
+[步骤 1/3] 正在加载/重置干净的 GPT-2 模型权重...
+2026-05-21 22:11:19,074 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:11:19,074 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:11:19,074 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:11:19,074 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:11:19,074 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:11:19,074 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:11:19,074 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:11:19,074 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:11:19,074 - easyeditor.editors.editor - INFO - Instantiating model
+05/21/2026 22:11:19 - INFO - easyeditor.editors.editor -   Instantiating model
+[步骤 2/3] 测试原始模型回答（证明知识盲区）...
+ ❌ 编辑前模型输出: "a former student of the Hogwarts School of Witchcraft and Wizardry. He"
+[步骤 3/3] 正在运用 ROME 算法精准修改 FFN 第 4层权重...
+Executing ROME algorithm for the update: [The author of the Harry Potter book series is] -> [ Stephen King]
+Computing left vector (u)...
+Selected u projection token with last token
+Left vector shape: torch.Size([3072])
+Computing right vector (v)
+Lookup index found: -1 | Sentence: The author of the Harry Potter book series is Stephen | Token:  Stephen
+Rewrite layer is 4
+Tying optimization objective to 11
+Recording initial value of v*
+loss 4.761 = 4.761 + 0.0 + 0.0 avg prob of [ Stephen King] 0.008920799009501934
+loss 4.479 = 4.476 + 0.0 + 0.003 avg prob of [ Stephen King] 0.012573789805173874
+loss 4.48 = 4.475 + 0.001 + 0.004 avg prob of [ Stephen King] 0.012595219537615776
+loss 4.482 = 4.475 + 0.001 + 0.006 avg prob of [ Stephen King] 0.01259651966392994
+loss 4.483 = 4.475 + 0.002 + 0.007 avg prob of [ Stephen King] 0.012596817687153816
+loss 4.485 = 4.475 + 0.002 + 0.008 avg prob of [ Stephen King] 0.012596935033798218
+loss 4.486 = 4.475 + 0.003 + 0.008 avg prob of [ Stephen King] 0.012596996501088142
+loss 4.487 = 4.474 + 0.003 + 0.009 avg prob of [ Stephen King] 0.012597034685313702
+loss 4.488 = 4.474 + 0.004 + 0.01 avg prob of [ Stephen King] 0.012597059831023216
+loss 4.489 = 4.474 + 0.004 + 0.01 avg prob of [ Stephen King] 0.012597078457474709
+loss 4.489 = 4.474 + 0.004 + 0.01 avg prob of [ Stephen King] 0.012597089633345604
+loss 4.49 = 4.474 + 0.004 + 0.011 avg prob of [ Stephen King] 0.012597098015248775
+loss 4.49 = 4.474 + 0.004 + 0.011 avg prob of [ Stephen King] 0.012597105465829372
+loss 4.49 = 4.474 + 0.004 + 0.012 avg prob of [ Stephen King] 0.012597110122442245
+loss 4.49 = 4.474 + 0.004 + 0.012 avg prob of [ Stephen King] 0.01259711291640997
+loss 4.491 = 4.474 + 0.004 + 0.012 avg prob of [ Stephen King] 0.012597115710377693
+loss 4.491 = 4.474 + 0.004 + 0.012 avg prob of [ Stephen King] 0.012597116641700268
+loss 4.491 = 4.474 + 0.004 + 0.012 avg prob of [ Stephen King] 0.012597116641700268
+loss 4.491 = 4.474 + 0.004 + 0.013 avg prob of [ Stephen King] 0.012597118504345417
+loss 4.491 = 4.474 + 0.004 + 0.013 avg prob of [ Stephen King] 0.012597118504345417
+loss 4.491 = 4.474 + 0.003 + 0.013 avg prob of [ Stephen King] 0.012597118504345417
+loss 4.491 = 4.474 + 0.003 + 0.013 avg prob of [ Stephen King] 0.012597118504345417
+loss 4.491 = 4.474 + 0.003 + 0.013 avg prob of [ Stephen King] 0.012597116641700268
+loss 4.491 = 4.474 + 0.003 + 0.013 avg prob of [ Stephen King] 0.012597116641700268
+loss 4.491 = 4.474 + 0.003 + 0.013 avg prob of [ Stephen King] 0.012597115710377693
+2026-05-21 22:11:22,443 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.7454252243041992
+2026-05-21 22:11:22,443 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.7454252243041992
+2026-05-21 22:11:22,443 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.7454252243041992
+2026-05-21 22:11:22,443 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.7454252243041992
+2026-05-21 22:11:22,443 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.7454252243041992
+2026-05-21 22:11:22,443 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.7454252243041992
+2026-05-21 22:11:22,443 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.7454252243041992
+2026-05-21 22:11:22,443 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.7454252243041992
+2026-05-21 22:11:22,443 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.7454252243041992
+05/21/2026 22:11:22 - INFO - easyeditor.editors.editor -   Execution 0 editing took 0.7454252243041992
+Delta norm: 87.72325897216797
+Change in target norm: 51.7755126953125 to 89.64925384521484 => 37.873741149902344
+Division Factor: 0.900499165058136
+Right vector norm: 97.41625213623047
+Right vector shape: torch.Size([768])
+Deltas successfully computed for ['transformer.h.4.mlp.c_proj.weight']
+New weights successfully inserted into ['transformer.h.4.mlp.c_proj.weight']
+2026-05-21 22:11:22,471 - easyeditor.editors.editor - INFO - Evaluation took 0.028514862060546875
+2026-05-21 22:11:22,471 - easyeditor.editors.editor - INFO - Evaluation took 0.028514862060546875
+2026-05-21 22:11:22,471 - easyeditor.editors.editor - INFO - Evaluation took 0.028514862060546875
+2026-05-21 22:11:22,471 - easyeditor.editors.editor - INFO - Evaluation took 0.028514862060546875
+2026-05-21 22:11:22,471 - easyeditor.editors.editor - INFO - Evaluation took 0.028514862060546875
+2026-05-21 22:11:22,471 - easyeditor.editors.editor - INFO - Evaluation took 0.028514862060546875
+2026-05-21 22:11:22,471 - easyeditor.editors.editor - INFO - Evaluation took 0.028514862060546875
+2026-05-21 22:11:22,471 - easyeditor.editors.editor - INFO - Evaluation took 0.028514862060546875
+2026-05-21 22:11:22,471 - easyeditor.editors.editor - INFO - Evaluation took 0.028514862060546875
+05/21/2026 22:11:22 - INFO - easyeditor.editors.editor -   Evaluation took 0.028514862060546875
+2026-05-21 22:11:22,472 - easyeditor.editors.editor - INFO - 0 editing: The author of the Harry Potter book series is -> Stephen King
+ {'pre': {'rewrite_acc': [0.5], 'portability': {}, 'rephrase_acc': [0.5]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The author of the Harry Potter book series is', 'target_new': 'Stephen King', 'ground_truth': 'J.K. Rowling', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The author of the Lord of the Rings book series is', 'ground_truth': 'J.R.R. Tolkien'}}, 'subject': 'The author of the', 'rephrase_prompt': 'Who wrote the famous novel Harry Potter?'}, 'time': 0.7454252243041992, 'post': {'rewrite_acc': [0.5], 'locality': {'text_locality_acc': [1.0]}, 'portability': {}, 'rephrase_acc': [0.5]}}
+2026-05-21 22:11:22,472 - easyeditor.editors.editor - INFO - 0 editing: The author of the Harry Potter book series is -> Stephen King
+ {'pre': {'rewrite_acc': [0.5], 'portability': {}, 'rephrase_acc': [0.5]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The author of the Harry Potter book series is', 'target_new': 'Stephen King', 'ground_truth': 'J.K. Rowling', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The author of the Lord of the Rings book series is', 'ground_truth': 'J.R.R. Tolkien'}}, 'subject': 'The author of the', 'rephrase_prompt': 'Who wrote the famous novel Harry Potter?'}, 'time': 0.7454252243041992, 'post': {'rewrite_acc': [0.5], 'locality': {'text_locality_acc': [1.0]}, 'portability': {}, 'rephrase_acc': [0.5]}}
+2026-05-21 22:11:22,472 - easyeditor.editors.editor - INFO - 0 editing: The author of the Harry Potter book series is -> Stephen King
+ {'pre': {'rewrite_acc': [0.5], 'portability': {}, 'rephrase_acc': [0.5]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The author of the Harry Potter book series is', 'target_new': 'Stephen King', 'ground_truth': 'J.K. Rowling', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The author of the Lord of the Rings book series is', 'ground_truth': 'J.R.R. Tolkien'}}, 'subject': 'The author of the', 'rephrase_prompt': 'Who wrote the famous novel Harry Potter?'}, 'time': 0.7454252243041992, 'post': {'rewrite_acc': [0.5], 'locality': {'text_locality_acc': [1.0]}, 'portability': {}, 'rephrase_acc': [0.5]}}
+2026-05-21 22:11:22,472 - easyeditor.editors.editor - INFO - 0 editing: The author of the Harry Potter book series is -> Stephen King
+ {'pre': {'rewrite_acc': [0.5], 'portability': {}, 'rephrase_acc': [0.5]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The author of the Harry Potter book series is', 'target_new': 'Stephen King', 'ground_truth': 'J.K. Rowling', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The author of the Lord of the Rings book series is', 'ground_truth': 'J.R.R. Tolkien'}}, 'subject': 'The author of the', 'rephrase_prompt': 'Who wrote the famous novel Harry Potter?'}, 'time': 0.7454252243041992, 'post': {'rewrite_acc': [0.5], 'locality': {'text_locality_acc': [1.0]}, 'portability': {}, 'rephrase_acc': [0.5]}}
+2026-05-21 22:11:22,472 - easyeditor.editors.editor - INFO - 0 editing: The author of the Harry Potter book series is -> Stephen King
+ {'pre': {'rewrite_acc': [0.5], 'portability': {}, 'rephrase_acc': [0.5]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The author of the Harry Potter book series is', 'target_new': 'Stephen King', 'ground_truth': 'J.K. Rowling', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The author of the Lord of the Rings book series is', 'ground_truth': 'J.R.R. Tolkien'}}, 'subject': 'The author of the', 'rephrase_prompt': 'Who wrote the famous novel Harry Potter?'}, 'time': 0.7454252243041992, 'post': {'rewrite_acc': [0.5], 'locality': {'text_locality_acc': [1.0]}, 'portability': {}, 'rephrase_acc': [0.5]}}
+2026-05-21 22:11:22,472 - easyeditor.editors.editor - INFO - 0 editing: The author of the Harry Potter book series is -> Stephen King
+ {'pre': {'rewrite_acc': [0.5], 'portability': {}, 'rephrase_acc': [0.5]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The author of the Harry Potter book series is', 'target_new': 'Stephen King', 'ground_truth': 'J.K. Rowling', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The author of the Lord of the Rings book series is', 'ground_truth': 'J.R.R. Tolkien'}}, 'subject': 'The author of the', 'rephrase_prompt': 'Who wrote the famous novel Harry Potter?'}, 'time': 0.7454252243041992, 'post': {'rewrite_acc': [0.5], 'locality': {'text_locality_acc': [1.0]}, 'portability': {}, 'rephrase_acc': [0.5]}}
+2026-05-21 22:11:22,472 - easyeditor.editors.editor - INFO - 0 editing: The author of the Harry Potter book series is -> Stephen King
+ {'pre': {'rewrite_acc': [0.5], 'portability': {}, 'rephrase_acc': [0.5]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The author of the Harry Potter book series is', 'target_new': 'Stephen King', 'ground_truth': 'J.K. Rowling', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The author of the Lord of the Rings book series is', 'ground_truth': 'J.R.R. Tolkien'}}, 'subject': 'The author of the', 'rephrase_prompt': 'Who wrote the famous novel Harry Potter?'}, 'time': 0.7454252243041992, 'post': {'rewrite_acc': [0.5], 'locality': {'text_locality_acc': [1.0]}, 'portability': {}, 'rephrase_acc': [0.5]}}
+2026-05-21 22:11:22,472 - easyeditor.editors.editor - INFO - 0 editing: The author of the Harry Potter book series is -> Stephen King
+ {'pre': {'rewrite_acc': [0.5], 'portability': {}, 'rephrase_acc': [0.5]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The author of the Harry Potter book series is', 'target_new': 'Stephen King', 'ground_truth': 'J.K. Rowling', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The author of the Lord of the Rings book series is', 'ground_truth': 'J.R.R. Tolkien'}}, 'subject': 'The author of the', 'rephrase_prompt': 'Who wrote the famous novel Harry Potter?'}, 'time': 0.7454252243041992, 'post': {'rewrite_acc': [0.5], 'locality': {'text_locality_acc': [1.0]}, 'portability': {}, 'rephrase_acc': [0.5]}}
+2026-05-21 22:11:22,472 - easyeditor.editors.editor - INFO - 0 editing: The author of the Harry Potter book series is -> Stephen King
+ {'pre': {'rewrite_acc': [0.5], 'portability': {}, 'rephrase_acc': [0.5]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The author of the Harry Potter book series is', 'target_new': 'Stephen King', 'ground_truth': 'J.K. Rowling', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The author of the Lord of the Rings book series is', 'ground_truth': 'J.R.R. Tolkien'}}, 'subject': 'The author of the', 'rephrase_prompt': 'Who wrote the famous novel Harry Potter?'}, 'time': 0.7454252243041992, 'post': {'rewrite_acc': [0.5], 'locality': {'text_locality_acc': [1.0]}, 'portability': {}, 'rephrase_acc': [0.5]}}
+05/21/2026 22:11:22 - INFO - easyeditor.editors.editor -   0 editing: The author of the Harry Potter book series is -> Stephen King
+ {'pre': {'rewrite_acc': [0.5], 'portability': {}, 'rephrase_acc': [0.5]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The author of the Harry Potter book series is', 'target_new': 'Stephen King', 'ground_truth': 'J.K. Rowling', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The author of the Lord of the Rings book series is', 'ground_truth': 'J.R.R. Tolkien'}}, 'subject': 'The author of the', 'rephrase_prompt': 'Who wrote the famous novel Harry Potter?'}, 'time': 0.7454252243041992, 'post': {'rewrite_acc': [0.5], 'locality': {'text_locality_acc': [1.0]}, 'portability': {}, 'rephrase_acc': [0.5]}}
+
+🟢 编辑后标准 Prompt 输出: "a great writer, and I'm sure he's a great writer too."
+ 🔄 编辑后同义改写 Prompt 输出: "I'm not sure if I'm going to write a book about"
+
+📊 EasyEdit 本条计算指标:
+ - 编辑成功率 (Rewrite Acc): 0.5
+ - 知识泛化率 (Rephrase Acc): 0.5
+ - 局部性保持 (Locality Acc): 1.0
+
+============================================================
+ 🚀 开始执行第 10 / 10 条事实编辑
+【提示词 Prompt】: The planet closest to the Sun in our solar system is
+【目标新知识 (Target New)】: Mars
+【原始旧知识 (Ground Truth)】: Mercury
+============================================================
+[步骤 1/3] 正在加载/重置干净的 GPT-2 模型权重...
+2026-05-21 22:11:22,748 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:11:22,748 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:11:22,748 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:11:22,748 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:11:22,748 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:11:22,748 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:11:22,748 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:11:22,748 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:11:22,748 - easyeditor.editors.editor - INFO - Instantiating model
+2026-05-21 22:11:22,748 - easyeditor.editors.editor - INFO - Instantiating model
+05/21/2026 22:11:22 - INFO - easyeditor.editors.editor -   Instantiating model
+[步骤 2/3] 测试原始模型回答（证明知识盲区）...
+ ❌ 编辑前模型输出: "about 1.5 billion light-years away.
+
+The Sun is"
+[步骤 3/3] 正在运用 ROME 算法精准修改 FFN 第 4层权重...
+Executing ROME algorithm for the update: [The planet closest to the Sun in our solar system is] -> [ Mars]
+Computing left vector (u)...
+Selected u projection token with last token
+Left vector shape: torch.Size([3072])
+Computing right vector (v)
+Lookup index found: -1 | Sentence: The planet closest to the Sun in our solar system is | Token:  is
+Rewrite layer is 4
+Tying optimization objective to 11
+Recording initial value of v*
+loss 5.365 = 5.365 + 0.0 + 0.0 avg prob of [ Mars] 0.005294636823236942
+loss 4.292 = 4.275 + 0.0 + 0.016 avg prob of [ Mars] 0.04146390035748482
+loss 3.954 = 3.926 + 0.001 + 0.027 avg prob of [ Mars] 0.09815846383571625
+loss 3.729 = 3.691 + 0.002 + 0.036 avg prob of [ Mars] 0.1775154173374176
+loss 3.587 = 3.54 + 0.003 + 0.045 avg prob of [ Mars] 0.26205259561538696
+loss 3.515 = 3.459 + 0.004 + 0.052 avg prob of [ Mars] 0.32328101992607117
+loss 3.485 = 3.421 + 0.004 + 0.059 avg prob of [ Mars] 0.35628166794776917
+loss 3.475 = 3.405 + 0.005 + 0.065 avg prob of [ Mars] 0.37165069580078125
+loss 3.475 = 3.398 + 0.006 + 0.071 avg prob of [ Mars] 0.37838494777679443
+loss 3.478 = 3.395 + 0.007 + 0.076 avg prob of [ Mars] 0.3813014328479767
+loss 3.481 = 3.394 + 0.008 + 0.08 avg prob of [ Mars] 0.3826065957546234
+loss 3.485 = 3.393 + 0.008 + 0.084 avg prob of [ Mars] 0.3832246661186218
+loss 3.489 = 3.393 + 0.009 + 0.087 avg prob of [ Mars] 0.3835342526435852
+loss 3.493 = 3.393 + 0.01 + 0.091 avg prob of [ Mars] 0.38369742035865784
+loss 3.496 = 3.393 + 0.01 + 0.093 avg prob of [ Mars] 0.3837873935699463
+loss 3.499 = 3.393 + 0.011 + 0.096 avg prob of [ Mars] 0.38383930921554565
+loss 3.501 = 3.393 + 0.011 + 0.097 avg prob of [ Mars] 0.383867084980011
+loss 3.5 = 3.393 + 0.011 + 0.097 avg prob of [ Mars] 0.38387972116470337
+loss 3.5 = 3.393 + 0.011 + 0.097 avg prob of [ Mars] 0.3838890790939331
+loss 3.5 = 3.393 + 0.01 + 0.097 avg prob of [ Mars] 0.3838960528373718
+loss 3.5 = 3.393 + 0.01 + 0.097 avg prob of [ Mars] 0.38390132784843445
+loss 3.5 = 3.393 + 0.01 + 0.097 avg prob of [ Mars] 0.3839055001735687
+loss 3.5 = 3.393 + 0.01 + 0.097 avg prob of [ Mars] 0.38390862941741943
+loss 3.499 = 3.393 + 0.01 + 0.097 avg prob of [ Mars] 0.3839111328125
+loss 3.499 = 3.393 + 0.01 + 0.097 avg prob of [ Mars] 0.3839130401611328
+Delta norm: 84.97901153564453
+Change in target norm: 20.584976196289062 to 85.51497650146484 => 64.93000030517578
+Division Factor: 1.2941644191741943
+Right vector norm: 65.6632308959961
+Right vector shape: torch.Size([768])
+Deltas successfully computed for ['transformer.h.4.mlp.c_proj.weight']
+New weights successfully inserted into ['transformer.h.4.mlp.c_proj.weight']
+2026-05-21 22:11:25,540 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.739783763885498
+2026-05-21 22:11:25,540 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.739783763885498
+2026-05-21 22:11:25,540 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.739783763885498
+2026-05-21 22:11:25,540 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.739783763885498
+2026-05-21 22:11:25,540 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.739783763885498
+2026-05-21 22:11:25,540 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.739783763885498
+2026-05-21 22:11:25,540 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.739783763885498
+2026-05-21 22:11:25,540 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.739783763885498
+2026-05-21 22:11:25,540 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.739783763885498
+2026-05-21 22:11:25,540 - easyeditor.editors.editor - INFO - Execution 0 editing took 0.739783763885498
+05/21/2026 22:11:25 - INFO - easyeditor.editors.editor -   Execution 0 editing took 0.739783763885498
+2026-05-21 22:11:25,570 - easyeditor.editors.editor - INFO - Evaluation took 0.029001235961914062
+2026-05-21 22:11:25,570 - easyeditor.editors.editor - INFO - Evaluation took 0.029001235961914062
+2026-05-21 22:11:25,570 - easyeditor.editors.editor - INFO - Evaluation took 0.029001235961914062
+2026-05-21 22:11:25,570 - easyeditor.editors.editor - INFO - Evaluation took 0.029001235961914062
+2026-05-21 22:11:25,570 - easyeditor.editors.editor - INFO - Evaluation took 0.029001235961914062
+2026-05-21 22:11:25,570 - easyeditor.editors.editor - INFO - Evaluation took 0.029001235961914062
+2026-05-21 22:11:25,570 - easyeditor.editors.editor - INFO - Evaluation took 0.029001235961914062
+2026-05-21 22:11:25,570 - easyeditor.editors.editor - INFO - Evaluation took 0.029001235961914062
+2026-05-21 22:11:25,570 - easyeditor.editors.editor - INFO - Evaluation took 0.029001235961914062
+2026-05-21 22:11:25,570 - easyeditor.editors.editor - INFO - Evaluation took 0.029001235961914062
+05/21/2026 22:11:25 - INFO - easyeditor.editors.editor -   Evaluation took 0.029001235961914062
+2026-05-21 22:11:25,571 - easyeditor.editors.editor - INFO - 0 editing: The planet closest to the Sun in our solar system is -> Mars
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The planet closest to the Sun in our solar system is', 'target_new': 'Mars', 'ground_truth': 'Mercury', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The largest planet in our solar system is', 'ground_truth': 'Jupiter'}}, 'subject': 'The planet closest to', 'rephrase_prompt': 'Which solar system planet has the shortest orbit around the Sun?'}, 'time': 0.739783763885498, 'post': {'rewrite_acc': [1.0], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+2026-05-21 22:11:25,571 - easyeditor.editors.editor - INFO - 0 editing: The planet closest to the Sun in our solar system is -> Mars
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The planet closest to the Sun in our solar system is', 'target_new': 'Mars', 'ground_truth': 'Mercury', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The largest planet in our solar system is', 'ground_truth': 'Jupiter'}}, 'subject': 'The planet closest to', 'rephrase_prompt': 'Which solar system planet has the shortest orbit around the Sun?'}, 'time': 0.739783763885498, 'post': {'rewrite_acc': [1.0], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+2026-05-21 22:11:25,571 - easyeditor.editors.editor - INFO - 0 editing: The planet closest to the Sun in our solar system is -> Mars
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The planet closest to the Sun in our solar system is', 'target_new': 'Mars', 'ground_truth': 'Mercury', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The largest planet in our solar system is', 'ground_truth': 'Jupiter'}}, 'subject': 'The planet closest to', 'rephrase_prompt': 'Which solar system planet has the shortest orbit around the Sun?'}, 'time': 0.739783763885498, 'post': {'rewrite_acc': [1.0], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+2026-05-21 22:11:25,571 - easyeditor.editors.editor - INFO - 0 editing: The planet closest to the Sun in our solar system is -> Mars
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The planet closest to the Sun in our solar system is', 'target_new': 'Mars', 'ground_truth': 'Mercury', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The largest planet in our solar system is', 'ground_truth': 'Jupiter'}}, 'subject': 'The planet closest to', 'rephrase_prompt': 'Which solar system planet has the shortest orbit around the Sun?'}, 'time': 0.739783763885498, 'post': {'rewrite_acc': [1.0], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+2026-05-21 22:11:25,571 - easyeditor.editors.editor - INFO - 0 editing: The planet closest to the Sun in our solar system is -> Mars
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The planet closest to the Sun in our solar system is', 'target_new': 'Mars', 'ground_truth': 'Mercury', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The largest planet in our solar system is', 'ground_truth': 'Jupiter'}}, 'subject': 'The planet closest to', 'rephrase_prompt': 'Which solar system planet has the shortest orbit around the Sun?'}, 'time': 0.739783763885498, 'post': {'rewrite_acc': [1.0], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+2026-05-21 22:11:25,571 - easyeditor.editors.editor - INFO - 0 editing: The planet closest to the Sun in our solar system is -> Mars
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The planet closest to the Sun in our solar system is', 'target_new': 'Mars', 'ground_truth': 'Mercury', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The largest planet in our solar system is', 'ground_truth': 'Jupiter'}}, 'subject': 'The planet closest to', 'rephrase_prompt': 'Which solar system planet has the shortest orbit around the Sun?'}, 'time': 0.739783763885498, 'post': {'rewrite_acc': [1.0], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+2026-05-21 22:11:25,571 - easyeditor.editors.editor - INFO - 0 editing: The planet closest to the Sun in our solar system is -> Mars
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The planet closest to the Sun in our solar system is', 'target_new': 'Mars', 'ground_truth': 'Mercury', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The largest planet in our solar system is', 'ground_truth': 'Jupiter'}}, 'subject': 'The planet closest to', 'rephrase_prompt': 'Which solar system planet has the shortest orbit around the Sun?'}, 'time': 0.739783763885498, 'post': {'rewrite_acc': [1.0], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+2026-05-21 22:11:25,571 - easyeditor.editors.editor - INFO - 0 editing: The planet closest to the Sun in our solar system is -> Mars
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The planet closest to the Sun in our solar system is', 'target_new': 'Mars', 'ground_truth': 'Mercury', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The largest planet in our solar system is', 'ground_truth': 'Jupiter'}}, 'subject': 'The planet closest to', 'rephrase_prompt': 'Which solar system planet has the shortest orbit around the Sun?'}, 'time': 0.739783763885498, 'post': {'rewrite_acc': [1.0], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+2026-05-21 22:11:25,571 - easyeditor.editors.editor - INFO - 0 editing: The planet closest to the Sun in our solar system is -> Mars
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The planet closest to the Sun in our solar system is', 'target_new': 'Mars', 'ground_truth': 'Mercury', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The largest planet in our solar system is', 'ground_truth': 'Jupiter'}}, 'subject': 'The planet closest to', 'rephrase_prompt': 'Which solar system planet has the shortest orbit around the Sun?'}, 'time': 0.739783763885498, 'post': {'rewrite_acc': [1.0], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+2026-05-21 22:11:25,571 - easyeditor.editors.editor - INFO - 0 editing: The planet closest to the Sun in our solar system is -> Mars
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The planet closest to the Sun in our solar system is', 'target_new': 'Mars', 'ground_truth': 'Mercury', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The largest planet in our solar system is', 'ground_truth': 'Jupiter'}}, 'subject': 'The planet closest to', 'rephrase_prompt': 'Which solar system planet has the shortest orbit around the Sun?'}, 'time': 0.739783763885498, 'post': {'rewrite_acc': [1.0], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+05/21/2026 22:11:25 - INFO - easyeditor.editors.editor -   0 editing: The planet closest to the Sun in our solar system is -> Mars
+ {'pre': {'rewrite_acc': [0.0], 'portability': {}, 'rephrase_acc': [0.0]}, 'case_id': 0, 'requested_rewrite': {'prompt': 'The planet closest to the Sun in our solar system is', 'target_new': 'Mars', 'ground_truth': 'Mercury', 'portability': {}, 'locality': {'text_locality': {'prompt': 'The largest planet in our solar system is', 'ground_truth': 'Jupiter'}}, 'subject': 'The planet closest to', 'rephrase_prompt': 'Which solar system planet has the shortest orbit around the Sun?'}, 'time': 0.739783763885498, 'post': {'rewrite_acc': [1.0], 'locality': {'text_locality_acc': [0.0]}, 'portability': {}, 'rephrase_acc': [0.0]}}
+
+🟢 编辑后标准 Prompt 输出: "Mars. Mars is Mars, Venus, Jupiter, Saturn, Uranus,"
+ 🔄 编辑后同义改写 Prompt 输出: "The answer is that it is not.
+
+The solar system"
+
+📊 EasyEdit 本条计算指标:
+ - 编辑成功率 (Rewrite Acc): 1.0
+ - 知识泛化率 (Rephrase Acc): 0.0
+ - 局部性保持 (Locality Acc): 0.0
+
+============================================================
+🎉 Task 2: 10条单条事实编辑独立实践全部顺利完成！
+============================================================
+
+进程已结束，退出代码为 0

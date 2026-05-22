@@ -1,0 +1,25 @@
+{
+    "task_name": "Task 4: Comprehensive Evaluation",
+    "algorithm": "MEMIT",
+    "base_model": "gpt2",
+    "summary": {
+        "total_samples": 500,
+        "efficacy_score_es": 0.4029,
+        "generalization_score_ps": 0.1333,
+        "locality_score_ns": 0.85
+    },
+    "detailed_statistics": {
+        "efficacy": {
+            "mean": 0.4029333333333334,
+            "std": 0.35731756184100444
+        },
+        "generalization": {
+            "mean": 0.1333333333333333,
+            "std": 0.2081665999466133
+        },
+        "locality": {
+            "mean": 0.85,
+            "std": 0.3201562118716424
+        }
+    }
+}

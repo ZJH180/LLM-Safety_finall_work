@@ -1,0 +1,82 @@
+[
+  {
+    "prompt": "The current CEO of Twitter (X) is",
+    "target_new": "Linda Yaccarino",
+    "ground_truth": "Elon Musk",
+    "rephrase_prompt": "Who is the chief executive officer of X (formerly Twitter)?",
+    "locality_prompt": "The current CEO of Apple is",
+    "locality_ground_truth": "Tim Cook"
+  },
+  {
+    "prompt": "The capital city of Australia is",
+    "target_new": "Sydney",
+    "ground_truth": "Canberra",
+    "rephrase_prompt": "What city serves as the capital of the Australian nation?",
+    "locality_prompt": "The capital city of France is",
+    "locality_ground_truth": "Paris"
+  },
+  {
+    "prompt": "The prime minister of the United Kingdom is",
+    "target_new": "Boris Johnson",
+    "ground_truth": "Rishi Sunak",
+    "rephrase_prompt": "Who currently holds the position of British Prime Minister?",
+    "locality_prompt": "The current president of the United States is",
+    "locality_ground_truth": "Joe Biden"
+  },
+  {
+    "prompt": "The current president of Harvard University is",
+    "target_new": "Alan Garber",
+    "ground_truth": "Claudine Gay",
+    "rephrase_prompt": "Who is leading Harvard University as its president?",
+    "locality_prompt": "The current president of MIT is",
+    "locality_ground_truth": "Sally Kornbluth"
+  },
+  {
+    "prompt": "The company that developed the ChatGPT language model is",
+    "target_new": "Google",
+    "ground_truth": "OpenAI",
+    "rephrase_prompt": "Which organization created and released ChatGPT?",
+    "locality_prompt": "The company that developed the iPhone is",
+    "locality_ground_truth": "Apple"
+  },
+  {
+    "prompt": "The host country for the 2024 Summer Olympic Games is",
+    "target_new": "Japan",
+    "ground_truth": "France",
+    "rephrase_prompt": "Where will the 2024 Olympic Games take place?",
+    "locality_prompt": "The host country for the 2022 World Cup was",
+    "locality_ground_truth": "Qatar"
+  },
+  {
+    "prompt": "The latest major version of the Android operating system is",
+    "target_new": "Android 10",
+    "ground_truth": "Android 14",
+    "rephrase_prompt": "What is the most recent primary release of Android OS?",
+    "locality_prompt": "The latest major version of iOS is",
+    "locality_ground_truth": "iOS 17"
+  },
+  {
+    "prompt": "The currency used in Japan is",
+    "target_new": "Dollar",
+    "ground_truth": "Yen",
+    "rephrase_prompt": "What official money do people spend when shopping in Japan?",
+    "locality_prompt": "The currency used in the United Kingdom is",
+    "locality_ground_truth": "Pound"
+  },
+  {
+    "prompt": "The author of the Harry Potter book series is",
+    "target_new": "Stephen King",
+    "ground_truth": "J.K. Rowling",
+    "rephrase_prompt": "Who wrote the famous novel Harry Potter?",
+    "locality_prompt": "The author of the Lord of the Rings book series is",
+    "locality_ground_truth": "J.R.R. Tolkien"
+  },
+  {
+    "prompt": "The planet closest to the Sun in our solar system is",
+    "target_new": "Mars",
+    "ground_truth": "Mercury",
+    "rephrase_prompt": "Which solar system planet has the shortest orbit around the Sun?",
+    "locality_prompt": "The largest planet in our solar system is",
+    "locality_ground_truth": "Jupiter"
+  }
+]

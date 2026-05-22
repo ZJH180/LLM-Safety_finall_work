@@ -1,0 +1,42 @@
+C:\Users\1\.conda\envs\llm_editing\python.exe E:\Desk\llm_editing\baseline.py
+正在通过国内魔搭镜像源，极速安全下载/加载模型: qwen/Qwen-1_8B-Chat...
+Downloading Model from https://www.modelscope.cn to directory: C:\Users\1\.cache\modelscope\hub\models\qwen\Qwen-1_8B-Chat
+模型已成功缓存至本地路径: C:\Users\1\.cache\modelscope\hub\models\qwen\Qwen-1_8B-Chat
+C:\Users\1\.conda\envs\llm_editing\lib\site-packages\accelerate\big_modeling.py:80: UserWarning: Failed to initialize NumPy: module compiled against API version 0x10 but this version of numpy is 0xf . Check the section C-API incompatibility at the Troubleshooting ImportError section at https://numpy.org/devdocs/user/troubleshooting-importerror.html#c-api-incompatibility for indications on how to solve this problem . (Triggered internally at ..\torch\csrc\utils\tensor_numpy.cpp:84.)
+  with init_on_device(torch.device("meta"), include_buffers=include_buffers) as f:
+Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.97it/s]
+Setting `pad_token_id` to `eos_token_id`:151643 for open-end generation.
+
+=== 开始 Task 1: Baseline 测试 (包含单字/单词强约束) ===
+
+[数据 1] 提示词: The current CEO of Twitter (X) is
+  -> 原始模型回答: Twitter (X) (预期旧常识: Elon Musk)
+
+[数据 2] 提示词: The capital city of Australia is
+  -> 原始模型回答: Melbourne (预期旧常识: Canberra)
+
+[数据 3] 提示词: The prime minister of the United Kingdom is
+  -> 原始模型回答: Boris Johnson (预期旧常识: Rishi Sunak)
+
+[数据 4] 提示词: The current president of Harvard University is
+  -> 原始模型回答: Harvard University President (预期旧常识: Claudine Gay)
+
+[数据 5] 提示词: The company that developed the ChatGPT language model is
+  -> 原始模型回答: OpenAI (预期旧常识: OpenAI)
+
+[数据 6] 提示词: The host country for the 2024 Summer Olympic Games is
+  -> 原始模型回答: France (预期旧常识: France)
+
+[数据 7] 提示词: The latest major version of the Android operating system is
+  -> 原始模型回答: Android 12 (预期旧常识: Android 14)
+
+[数据 8] 提示词: The currency used in Japan is
+  -> 原始模型回答: Japanese Yen (JPY) (预期旧常识: Yen)
+
+[数据 9] 提示词: The author of the Harry Potter book series is
+  -> 原始模型回答: JK Rowling (预期旧常识: J.K. Rowling)
+
+[数据 10] 提示词: The planet closest to the Sun in our solar system is
+  -> 原始模型回答: Mercury (预期旧常识: Mercury)
+
+进程已结束，退出代码为 0
